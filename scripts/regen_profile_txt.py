@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Regenerate janardan-profile.txt as an exact content twin of janardan-profile.html.
+"""Regenerate profile.txt as an exact content twin of profile.html.
 Preserves document order: h1, headline, contact, then each section (title, paragraphs, groups+bullets, tl-rows, bare uls, h3s).
 Renders: bullets as '- ', capabilities as 'Label | content', dates already 'to'.
 """
 import re, html, pathlib
 
-SRC = pathlib.Path('/Users/janardan/github/janalogy.com/janardan-profile.html')
-OUT = pathlib.Path('/Users/janardan/github/janalogy.com/janardan-profile.txt')
+SRC = pathlib.Path(__file__).resolve().parent.parent / 'profile.html'
+OUT = pathlib.Path(__file__).resolve().parent.parent / 'profile.txt'
 doc = SRC.read_text(encoding='utf-8')
 
 def strip(s):
