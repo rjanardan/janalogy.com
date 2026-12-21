@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Janardan Revuru: Director of Engineering, Enterprise SaaS and Product Delivery Leadership</title>
+<meta name="description" content="Janardan Revuru, Director of Engineering: enterprise SaaS and product engineering, organisation building, delivery governance and customer outcomes.">
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #2a1d21;
+    --muted: #6d5b58;
+    --wine: #742f3a;
+    --forest: #1e5547;
+    --brass: #a97933;
+    --paper: #fffdfb;
+    --cream: #faf3ec;
+    --blush: #f7eae6;
+    --sage: #eef4ef;
+    --line: #e4d7cb;
+    --serif: "Noto Serif", "Liberation Serif", Georgia, serif;
+    --sans: "Noto Sans", "Liberation Sans", Arial, sans-serif;
+    --mono: "JetBrains Mono", "Liberation Mono", "DejaVu Sans Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background: #ebe2d8; }
+  body { margin: 0; background: #ebe2d8; color: var(--ink); font: 7.95pt/1.3 var(--sans); }
+  main { width: 210mm; margin: 18px auto; padding: 11mm; background: var(--paper); box-shadow: 0 12px 30px rgba(50, 35, 25, .14); print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  a { color: var(--wine); text-decoration: none; }
+  p { margin: 0 0 4px; }
+  ul { margin: 2px 0 5px; padding: 0; list-style: none; }
+  li { position: relative; margin: 1.8px 0; padding-left: 10px; }
+  li::before { content: ""; position: absolute; left: 0; top: .5em; width: 4px; height: 4px; border-radius: 50%; background: var(--wine); }
+  b, strong { color: var(--ink); }
+
+  .topline { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+  .topline .mark { width: 21mm; height: 3px; background: var(--wine); }
+  .topline .thin { flex: 1; height: 1px; background: var(--line); }
+  .topline .brass { width: 9mm; height: 3px; background: var(--brass); }
+
+  .mast { display: grid; grid-template-columns: 1fr 27mm; gap: 8mm; align-items: end; }
+  .eyebrow { margin: 0 0 4px; color: var(--brass); font: 600 6.9pt/1.25 var(--mono); letter-spacing: .17em; text-transform: uppercase; }
+  h1 { margin: 0; color: var(--wine); font: 700 30pt/1.0 var(--serif); letter-spacing: -.015em; }
+  .headline { margin: 5px 0 0; color: var(--forest); font-size: 10.3pt; line-height: 1.3; font-weight: 700; }
+  .headline span { color: var(--muted); font-weight: 400; }
+  .contact { margin-top: 6px; color: var(--muted); font-size: 7.7pt; line-height: 1.47; }
+  .contact a { color: var(--wine); }
+  .portrait { margin: 0 0 1px; width: 27mm; height: 31mm; padding: 2px; border: 1px solid var(--line); background: #fff; box-shadow: 4px 4px 0 var(--blush); }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .statement { position: relative; margin: 10px 0 0; padding: 8px 11px 8px 12px; border-left: 3px solid var(--brass); background: var(--cream); font: 10.05pt/1.42 var(--serif); color: #3a2b2d; }
+  .statement b { color: var(--wine); }
+
+  .kicker { display: flex; align-items: center; gap: 8px; margin: 11px 0 5px; color: var(--wine); font: 600 6.9pt/1.1 var(--mono); letter-spacing: .15em; text-transform: uppercase; break-after: avoid; page-break-after: avoid; }
+  .kicker::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .kicker .mine { color: var(--forest); }
+
+  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 8px; }
+  .stat { min-height: 22.6mm; padding: 7px 7.5px 6px; background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--wine); break-inside: avoid; }
+  .stat:nth-child(5n+2) { border-top-color: var(--forest); background: var(--sage); }
+  .stat:nth-child(5n+3) { border-top-color: var(--brass); }
+  .stat:nth-child(5n+4) { border-top-color: var(--forest); }
+  .stat:nth-child(5n+5) { border-top-color: var(--wine); background: var(--blush); }
+  .stat b { display: block; margin-bottom: 2px; color: var(--wine); font: 700 15pt/1.02 var(--serif); letter-spacing: -.01em; }
+  .stat span { display: block; color: #554648; font-size: 6.95pt; line-height: 1.28; }
+
+  .rolefit { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 1px 0 4px; }
+  .rolefit .lab { font: 600 6.2pt/1.2 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--brass); margin-right: 2px; }
+  .chip { padding: 1px 5px 1.5px; border: 1px solid var(--line); background: #fff; color: #4d3d3f; font-size: 7.1pt; line-height: 1.34; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+  .card { padding: 7px 9px 6px; background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--wine); }
+  .card:nth-child(2) { border-top-color: var(--forest); }
+  .card:nth-child(3) { border-top-color: var(--brass); }
+  .card h3 { margin: 0 0 3px; color: var(--wine); font: 700 8.8pt/1.22 var(--serif); }
+  .card p { margin: 0 0 2px; font-size: 7.5pt; line-height: 1.34; color: #493a3d; }
+  .card li { font-size: 7.5pt; line-height: 1.34; margin: 1.6px 0; padding-left: 9px; }
+  .card li::before { width: 3px; height: 3px; top: .55em; background: var(--forest); }
+
+  .positions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; margin-top: 4px; }
+  .pos { padding-top: 4px; border-top: 1px solid var(--line); }
+  .pos b { display: block; color: var(--wine); font-size: 8.2pt; }
+  .pos span { display: block; color: var(--muted); font-size: 7.1pt; line-height: 1.33; }
+  .earlier { margin: 6px 0 0; color: var(--muted); font-size: 6.95pt; line-height: 1.34; }
+  .pfoot { display: flex; justify-content: space-between; gap: 8px; margin-top: 10px; padding-top: 3px; border-top: 1px solid var(--line); color: var(--muted); font-size: 6.7pt; }
+
+  .p2, .p3 { break-before: page; page-break-before: always; }
+  .runhead { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid var(--line); color: var(--muted); font: 600 6.6pt/1.2 var(--mono); letter-spacing: .11em; text-transform: uppercase; }
+  .runhead b { color: var(--wine); }
+  .sec { margin-top: 6px; }
+  .sec:first-of-type { margin-top: 0; }
+  .sec-h { display: flex; align-items: baseline; gap: 8px; margin: 0 0 3px; padding-bottom: 1px; border-bottom: 1px solid var(--line); break-after: avoid; page-break-after: avoid; }
+  .sec-h .num { color: var(--brass); font: 600 6.9pt/1 var(--mono); letter-spacing: .08em; }
+  .sec-h h2 { margin: 0; color: var(--wine); font: 700 10.4pt/1.17 var(--serif); }
+  .sec-h .side { margin-left: auto; color: var(--muted); font: 600 6.4pt/1.2 var(--mono); letter-spacing: .07em; text-transform: uppercase; }
+  .row { display: grid; grid-template-columns: 29mm 1fr; gap: 7px; margin: 0 0 5px; break-inside: avoid; }
+  .row .when { color: var(--muted); font: 600 6.9pt/1.33 var(--mono); }
+  .row .what b { color: var(--wine); }
+  .row .what .co { color: var(--forest); font-weight: 700; }
+  .row .what p { margin: 1px 0 2px; font-size: 7.6pt; }
+  .row .what .sub { color: var(--muted); font-size: 7.35pt; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; align-items: start; }
+  .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: start; }
+  .block { break-inside: avoid; }
+  .block h3 { margin: 0 0 2px; color: var(--wine); font: 700 8.6pt/1.25 var(--serif); }
+  .block p { margin: 0 0 3px; font-size: 7.65pt; line-height: 1.32; }
+  .block li { font-size: 7.6pt; line-height: 1.3; margin: 1.8px 0; }
+  .refs { display: grid; grid-template-columns: 1fr 1fr; gap: 1px 12px; font-size: 6.65pt; line-height: 1.25; }
+  .refs p { margin: 0; }
+  .footnote { display: flex; justify-content: space-between; gap: 10px; margin-top: 4px; padding-top: 3px; border-top: 1px solid var(--line); color: var(--muted); font-size: 6.7pt; }
+  .small { font-size: 7.3pt; line-height: 1.32; color: var(--muted); }
+  .p3 { font-size: 7.5pt; line-height: 1.25; }
+  .p3 li { margin: 1px 0; }
+  .p3 .sec-h h2 { font-size: 9.9pt; }
+
+  .doc-tools { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 0 0 12px; font: 600 9pt/1.2 var(--sans); }
+  .doc-tools a { text-decoration: none; }
+  .doc-tools .back { color: var(--muted); font-weight: 400; }
+  .doc-tools .dl { background: var(--wine); color: #fff; padding: 6px 12px; border-radius: 4px; display: inline-block; }
+  @media print { .doc-tools { display: none; } }
+  @page { size: A4; margin: 11mm; }
+  @media print {
+    html, body { background: #fff; }
+    main { width: auto; margin: 0; padding: 0; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav class="doc-tools" aria-label="Document actions">
+    <a class="back" href="index.html">&larr; janalogy.com</a>
+    <a class="dl" href="profile-enterprise.pdf" download="Janardan-Revuru-Profile-Enterprise.pdf">Download PDF</a>
+  </nav>
+  <!-- ================= PAGE 1 ================= -->
+  <section class="p1">
+    <div class="topline"><span class="mark"></span><span class="thin"></span><span class="brass"></span></div>
+    <header class="mast">
+      <div>
+        <p class="eyebrow">Director of Engineering &middot; Enterprise SaaS, product engineering and delivery leadership</p>
+        <h1>Janardan Revuru</h1>
+        <p class="headline">Organisation building <span>&middot;</span> Portfolio delivery and governance <span>&middot;</span> Customer outcomes <span>&middot;</span> AI-assisted engineering at scale</p>
+        <p class="contact">
+          Bengaluru, Karnataka, India 560100 &nbsp;&middot;&nbsp; +91 8050780608 &nbsp;&middot;&nbsp; +91 8884475000 &nbsp;&middot;&nbsp; <a href="mailto:janardan.revuru@gmail.com">janardan.revuru@gmail.com</a><br>
+          <a href="https://linkedin.com/in/rjanardan">linkedin.com/in/rjanardan</a> &nbsp;&middot;&nbsp; <a href="https://janalogy.com">janalogy.com</a>
+        </p>
+      </div>
+      <figure class="portrait"><img src="images/profile/headshot-resume.jpg" alt="Janardan Revuru"></figure>
+    </header>
+
+    <p class="statement">
+      Engineering leader who builds the organisation and the operating system that make delivery predictable. Over <b>9.8 years at Dell Technologies</b> I grew a Bengaluru engineering team from <b>2 to 100</b>, led 60 engineers directly across global locations, and owned the delivery system for a 600-engineer business unit: a 10-month release broken into vertical slices with high-value increments in 3 months, <b>3x</b> delivery velocity, engagement above 95% and attrition at 2% against a 7% average.
+    </p>
+
+    <div class="kicker"><span class="mine">01</span> The record in numbers</div>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>version-1.0 enterprise products across HPE, Dell and Tasman Networks</span></div>
+      <div class="stat"><b>2 &rarr; 100</b><span>Bengaluru team over 9.8 years; 60 led directly across global locations</span></div>
+      <div class="stat"><b>600</b><span>engineers moved to agentic workflows, 540 outside my line; 3x velocity, +30% engagement</span></div>
+      <div class="stat"><b>10 &rarr; 3 mo</b><span>release with late integration and back-loaded risk into high-value increments</span></div>
+      <div class="stat"><b>50% / 80%</b><span>support cases down; mean time to resolve down 80%</span></div>
+      <div class="stat"><b>2% vs 7%</b><span>attrition against company average; 95% retention of top talent</span></div>
+      <div class="stat"><b>3+1</b><span>patents: cybersecurity, job scheduling and user experience</span></div>
+      <div class="stat"><b>R&amp;D</b><span>Platform, Hybrid Cloud, Data, Server, Storage, networking</span></div>
+      <div class="stat"><b>22,500+</b><span>technologists across three community forums; 100+ events over 11 years</span></div>
+      <div class="stat"><b>PhD</b><span>Artificial Intelligence, expected 2028; M.Tech Data Science, BITS Pilani</span></div>
+    </div>
+
+    <div class="rolefit">
+      <span class="lab">ROLE FIT</span>
+      <span class="chip">Enterprise SaaS and product engineering</span>
+      <span class="chip">Portfolio delivery and governance</span>
+      <span class="chip">Hiring, leadership bench and retention</span>
+      <span class="chip">Metrics, KPIs and executive reporting</span>
+      <span class="chip">Cross-functional product partnership</span>
+      <span class="chip">Customer outcomes and supportability</span>
+      <span class="chip">Agile and Scrum at scale</span>
+      <span class="chip">AI-assisted software delivery</span>
+    </div>
+
+    <div class="kicker"><span class="mine">02</span> What I bring to a product and delivery mandate</div>
+    <div class="cards">
+      <div class="card">
+        <h3>Portfolio to predictable delivery</h3>
+        <ul>
+          <li>Appointed champion for Agile and Scrum at scale across 600 engineers; owned the design of roles, metrics, process, tools, releases and executive dashboards through a seven-year transformation.</li>
+          <li>Single prioritized backlog and vertical slicing put the whole organisation on the most important work; daily standups fed progress dashboards and leaders saw status daily; certified 100% of employees and leaders in Scrum; Senior Vice President's Game Changer award.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Organisation, bench and culture</h3>
+        <ul>
+          <li>Built the team in Bengaluru from 2 to 100 over 9.8 years; 60 engineers directly through five leaders; senior managers, architects and product owners reporting in. Promoted engineers into management roles, architects and quality engineering, and into Scrum Master, Product Owner and Release Manager roles.</li>
+          <li>95% retention of top talent; engagement above 95% with 100% in trust, integrity and psychological safety; attrition at 2% against a 7% average; campus hiring panels and mentoring for ten M.Tech students at BITS Pilani.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Customer outcomes and product depth</h3>
+        <ul>
+          <li>Owned management-plane and supportability software for enterprise data-protection appliances and distributed storage, and five-nines HA/DR clusters at HPE; support cases fell 50% and mean time to resolve fell 80% as team health improved.</li>
+          <li>Led user experience and interface for three version-1.0 enterprise products; modernised Google Web Toolkit to Angular; led CloudIQ SaaS telemetry and machine-learning models in production with 30% support-cost reduction; 3 granted patents and one published application.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="kicker"><span class="mine">03</span> Recent positions</div>
+    <div class="positions">
+      <div class="pos"><b>Dell Technologies</b><span>Director of Engineering<br>Aug 2021 to Sep 2026</span></div>
+      <div class="pos"><b>Dell Technologies</b><span>Senior Manager<br>Dec 2016 to Jul 2021</span></div>
+      <div class="pos"><b>Hewlett Packard Enterprise</b><span>Engineering Manager<br>Mar 2011 to Dec 2016</span></div>
+    </div>
+    <p class="earlier">Earlier, networking and telecom products (Feb 2011 to Jan 1997): <b>Nortel</b> &middot; <b>Motorola</b> &middot; <b>Tasman Networks</b> &middot; <b>SIEMENS</b> &middot; <b>Amber Networks</b> &middot; <b>Wipro</b></p>
+    <footer class="pfoot"><span>Janardan Revuru &middot; Director of Engineering</span><span>Bengaluru 560100 &middot; janalogy.com</span><span>Page 1 of 3</span></footer>
+  </section>
+
+  <!-- ================= PAGE 2 ================= -->
+  <section class="p2">
+    <header class="runhead"><span><b>Janardan Revuru</b> &middot; Enterprise SaaS, product engineering and delivery leadership</span><span>Page 2 of 3</span></header>
+
+    <div class="sec">
+      <div class="sec-h"><span class="num">01</span><h2>Experience</h2><span class="side">2011 to 2026</span></div>
+      <div class="row">
+        <div class="when">Aug 2021 to Sep 2026</div>
+        <div class="what"><b>Dell Technologies</b> <span class="co">| Director of Engineering</span><p>Led management-plane, supportability and Artificial Intelligence adoption across a 600-engineer, multi-geography business unit; grew a Bengaluru engineering team from 2 to 100, leading 60 engineers directly across global locations through five leaders. Appointed champion for Artificial Intelligence adoption and Agile and Scrum at scale.</p></div>
+      </div>
+      <div class="row">
+        <div class="when">Dec 2016 to Jul 2021</div>
+        <div class="what"><b>Dell Technologies</b> <span class="co">| Senior Manager</span><p>Managed engineering for enterprise data-protection appliances and distributed storage, taking user-interface and management software from early product definition to customer delivery; grew future leaders and subject-matter depth across the India function.</p></div>
+      </div>
+      <div class="row">
+        <div class="when">Mar 2011 to Dec 2016</div>
+        <div class="what"><b>Hewlett Packard Enterprise</b> <span class="co">| Engineering Manager</span><p>Owned Manageability Engineering for HPE Serviceguard: graphical user interface, Metrocluster, extended-distance cluster and toolkit across HP-UX and Linux, with customer experience and operational cost for distributed five-nines high-availability and disaster-recovery clusters.</p></div>
+      </div>
+      <div class="row">
+        <div class="when">Feb 2011 to Jan 1997</div>
+        <div class="what"><b>Earlier career</b> <span class="sub">Nortel (acquired by Avaya) &middot; Motorola &middot; Tasman Networks (acquired by Nortel) &middot; SIEMENS &middot; Amber Networks (acquired by Nokia) &middot; Wipro</span><p class="sub">Network management software, GSM 2.5G features (location update, lawful interception), router element-manager software, and EMEA customer-experience leadership for a secure-router product.</p></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="sec-h"><span class="num">02</span><h2>Portfolio delivery, governance and ways of working</h2><span class="side">600 engineers &middot; 7 years</span></div>
+      <ul>
+        <li><b>Appointed champion for Agile and Scrum at scale</b> across a 600-engineer business unit; led Dell's transformation by influence over about seven years, from waterfall to Agile Scrum and then Scrum at Scale; owned the design of roles, metrics, process, tools, releases and executive dashboards.</li>
+        <li><b>Broke a 10-month release with late integration and back-loaded risk into vertical slices</b> so high-value increments reached customers in 3 months: a single prioritized backlog and vertical slicing by product owners and architects put the whole organisation on the most important work, with no wasted resources, no repeated priority debates, and fungible, cross-skilled engineers contributing outside their home domain; <b>value landed in one month where it took three</b>.</li>
+        <li><b>Made delivery predictable:</b> sprint-level incremental planning, a strict minimum viable check per feature, automation-first delivery, feature flags to control risk, definition of ready and definition of done at interfaces so quality is built at each hand-off point (checkpoints and milestones kept for status), and solution-level demos with all stakeholders including product management for visibility, feedback and continuous learning.</li>
+        <li><b>Daily standups fed progress dashboards</b> so leaders saw status daily; defined, measured and improved Agile and Artificial Intelligence metrics across transformation programs applied to teams outside my line of reporting, and reviewed progress with executives monthly.</li>
+        <li><b>Certified 100% of employees and leaders in Scrum,</b> wrote the tutorial decks, and ran portfolio-level executive Scrum events; recognised with the <b>Senior Vice President's Game Changer award</b> for the transformation work.</li>
+        <li><b>AI adoption surfaced the next bottlenecks</b> (hardware scarcity for parallel testing and 4-hour builds for a one-line change), pointing to code layout and moving development to microservices with the least compile and deployment dependencies; weak story writing surfaced spec-driven development, specification and stakeholder agreement, attention to detail, and fewer coding and integration issues.</li>
+      </ul>
+    </div>
+
+    <div class="sec">
+      <div class="sec-h"><span class="num">03</span><h2>Organisation, hiring and leadership bench</h2><span class="side">2 &rarr; 100 &middot; 95% retention</span></div>
+      <ul>
+        <li><b>Built the engineering team in Bengaluru from the ground up to 100 engineers over 9.8 years;</b> led 60 engineers directly across global locations through five leaders; as site leader for the manageability engineering function grew it to 100 with global reporting lines and a one-team culture; grew the India site as a team player with a collaborative one-team mindset across geographies.</li>
+        <li><b>Senior managers, architects and product owners report in;</b> hired and coached niche hardware, file-system and security talent; grew engineers into management roles, architects and quality engineering, and into Scrum Master, Product Owner and Release Manager roles; held <b>95% retention of top talent</b>.</li>
+        <li><b>Ran campus hiring panels</b> at R V College of Engineering, Bengaluru; PSG College of Technology, Coimbatore; Manipal University Jaipur; International Institute of Information Technology, Bhubaneswar; official mentor to ten employees pursuing M.Tech at BITS Pilani.</li>
+        <li><b>Ran communities of practice</b> as Senior Engineering Manager: the Engineering Manager Community of Practice, plus DevOps, tooling and innovation workshops; graduated from the LEAD program, <b>top 2% of Dell Technologies leaders</b>.</li>
+        <li><b>Team engagement above 95% (top-decile),</b> with 100% in trust, integrity and psychological safety; attrition held at 2% against a 7% company average; customer outcomes moved with team health: <b>support cases fell 50% and mean time to resolve fell 80%</b>.</li>
+      </ul>
+    </div>
+
+    <footer class="footnote"><span>Janardan Revuru &middot; Director of Engineering</span><span>janalogy.com &middot; full profile and references on request</span><span>2 / 3</span></footer>
+  </section>
+
+  <!-- ================= PAGE 3 ================= -->
+  <section class="p3">
+    <header class="runhead"><span><b>Janardan Revuru</b> &middot; Product depth, AI adoption and credentials</span><span>Page 3 of 3</span></header>
+
+    <div class="sec">
+      <div class="sec-h"><span class="num">04</span><h2>Product, platform and customer outcomes</h2><span class="side">Enterprise software depth</span></div>
+      <div class="two">
+        <ul>
+          <li><b>Led manageability control-path engineering that other teams build on:</b> REST API infrastructure, database services, time-series, an Istio gateway, job sequencing and orchestration services, and alert simulation tooling.</li>
+          <li><b>As Manageability Engineering Manager for HPE Serviceguard,</b> owned the graphical user interface, Metrocluster, extended-distance cluster and toolkit across HP-UX and Linux; owned customer experience and operational cost reduction of distributed five-nines HA/DR clusters spanning sites, including business-continuity configurations.</li>
+          <li><b>At Dell,</b> responsible for system management of a distributed Kubernetes-based data-protection product; used Artificial Intelligence to bring graphical-interface delivery in by 6 months, enabling early customer demos and timely product decisions. Led Data Domain Virtual Edition API-based life-cycle management in Google Cloud, AWS and Azure, automated via Ansible playbooks for SAP customers.</li>
+          <li><b>Led engineering for management and supportability software</b> across enterprise data-protection appliances and distributed storage systems: file, block and object storage, storage tiers, backup and recovery, appliance serviceability, security, REST APIs, graphical user interface, microservices and observability.</li>
+          <li><b>Led the engineering side of user experience and interface for three version-1.0 enterprise products</b> across Hewlett Packard Enterprise, Dell and Tasman Networks: simplifying underlying complexity, one design system across the portfolio, and API-first compliance (OpenAPI, Redfish); co-inventor on three granted patents and one published application.</li>
+        </ul>
+        <ul>
+          <li><b>Modernised the web technology stack from Google Web Toolkit to Angular</b> in the data-protection domain; delivered appliance supportability and serviceability for the PowerProtect DD backup and recovery appliance; worked in the storage layer of the next-generation scale-out Data Domain platform, managing disks and performance measurement across all-flash systems.</li>
+          <li><b>Acted as first consumer of internal tooling,</b> validating Angular component reuse across scale-up and scale-out products; managed external vendor engagement for security-consultant delivery, working with Symphony Solutions (acquired by Harman) on security roles at Dell EMC.</li>
+          <li><b>Led engineering in CloudIQ (Dell AIOps),</b> a cloud-native SaaS monitoring platform for Dell's infrastructure portfolio: event-driven telemetry ingestion from customer premises, data processing, health scoring, anomaly detection and analytics; drove the measured-usage link to consumption billing and worked directly with Cassandra in the AIOps data platform. Owned the monitoring data lifecycle from collect to serve: 5-minute performance sampling, 1-second unsampled call tracing, 2-year retention, metadata-only security posture over encrypted remote connectivity with no workload payloads or consumer PII.</li>
+          <li><b>Built and deployed machine-learning models into production data-protection appliances:</b> capacity projection using AutoML, and machine-learning-driven support-cost reduction of 30%; led the next-generation scale-out product incorporating OpenTelemetry-based observability for telemetry, tracing and monitoring.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="sec-h"><span class="num">05</span><h2>Artificial Intelligence adoption and modernisation</h2><span class="side">600 engineers &middot; 3x</span></div>
+      <ul>
+        <li><b>Moved about 600 engineers</b> across a multi-geography business unit, <b>540 of them outside my line</b>, from assisted coding to agentic workflows using spec-driven development and an AI harness: <b>3x delivery velocity</b> on stories completed and story points delivered, and <b>30% higher engagement</b>.</li>
+        <li><b>Steered adoption through month-to-month shifts in models and tools:</b> carried early-adopter feedback into leadership decisions when a cloud-to-self-hosted vendor model change unsettled them; met web, file-system and driver C programmers at their different readiness (experienced systems programmers held that domain expertise comes from experience, and the models had to earn that trust); kept teams steady through job fears as access widened, holding evidence and transparent measures in front of leaders.</li>
+        <li><b>In a 60-engineer direct line:</b> Model Context Protocol tooling picked interface components from the library off design screens, taking graphical interface build from 6 weeks to 1 week; stub generation with AI validation and safeguarding of interface contracts took integration from 3 weeks to 1 week; Angular upgrades and security fixes took one third of the time. Adoption followed readiness: 30 percent early at one third of the time, 40 percent as models matured, and the last 30 percent brought along with steady support as job fears eased.</li>
+        <li><b>Fine-tuned on-premise code models</b> to a million-line codebase with Dell IT and evaluated per-team code-generation effectiveness; built the knowledge layer on the organisation's AI harness and large-language-model architecture documentation for grounded, non-hallucinating answers: wiki creation and update inside the agentic loop, reverse traceability, scenario analysis, and optimisation of system test scenarios with <b>80% cost savings</b>; applied PhD research concepts on grounding, trust and security.</li>
+      </ul>
+    </div>
+
+    <div class="sec">
+      <div class="sec-h"><span class="num">06</span><h2>Industry, academia and credentials</h2><span class="side">22,500+ &middot; PhD</span></div>
+      <div class="two">
+        <ul>
+          <li><b>Founder and organiser of three technology forums totalling 22,500+ technologists</b> (JavaScript Meetup since 2015, 13,278+; DARLing Meetup since 2025, 4,839+; Byte of Python since 2025, 4,770+), a ready Bengaluru network for hiring and industry connect; 100+ events over 11 years at Google, Microsoft, Dell, Hewlett Packard Enterprise, Nutanix, IBM, Navi, Brillio, GeekyAnts and Roku.</li>
+          <li><b>Education and research:</b> PhD in Artificial Intelligence, REVA University (part-time, expected June 2028), researching multi-agent systems knowledge and communication architectures; M.Tech in Data Science, BITS Pilani (2024); MBA in Marketing, Indira Gandhi National Open University; B.E. in Computer Science, Vijayanagar Engineering College. Research proposal at knowledgesidekick.org/phd/submission-1.html.</li>
+          <li><b>Affiliations and authorship:</b> Academic Council, Madanapalle Institute of Technology and Science (since 2025); Board of Studies, Kishkindha University (since 2024); Association for Computing Machinery member (since 2024); Google community leader (since 2020); Open Source India (since 2011); Technical Director, Huawei HarmonyOS Platform (till 2021); Web Technologies Advisory Group, Microsoft (till 2018); author, "Mastering TypeScript" (BPB, in progress); co-author, "Ethics, Integrity and Attitude" (Telugu Akademi).</li>
+        </ul>
+        <div class="refs" style="grid-template-columns:1fr">
+          <p><b>Systems and platform:</b> distributed systems, microservices, platform engineering, control-path services, architecture review, trade-off reasoning, five-nines HA/DR design, REST APIs (OpenAPI, Redfish), graphical user interface, customer supportability; OpenTelemetry, Arize Phoenix, monitoring, SLOs and error budgets, incident management, alerting.</p>
+          <p><b>Data, storage and security:</b> PostgreSQL + pgvector, Cassandra, SQLAlchemy, Alembic; time-series; data pipelines; telemetry lifecycle; file, block and object storage, NAS, SAN, SDS, storage tiers, backup and recovery, distributed storage, appliance supportability, serviceability, SMI-S; zero-trust, adaptive-trust authentication (patented), API security, governance.</p>
+          <p><b>Cloud, AI and delivery:</b> Google Cloud, Vertex AI, AWS, Azure; Kubernetes, Docker, Istio; Infrastructure as Code (Ansible); continuous integration and continuous delivery; PyTorch, TensorFlow, Hugging Face, fine-tuning, model evaluation, AutoML, Retrieval-Augmented Generation; LangGraph, Hermes Agent, Claude Code, Ollama, LiteLLM, DeepSeek API, Model Context Protocol; scaled Agile (Scrum, Scrum@Scale, SAFe), DevOps, software development life cycle.</p>
+          <p><b>Languages and web:</b> TypeScript, JavaScript, Node.js, Go, Java, J2EE, Spring Boot, Express, Python, HTML/CSS, Angular, Flutter/Dart.</p>
+          <p><b>Patents:</b> Temporary Access with Adaptive Trust Levels (US 20220337596); Parameter-Based Adaptive Scheduling of Jobs (US 20240354154); Temporary Access with Adaptive Trust Levels, Extension (US 20240244058); Suggesting and Validating User Interface Elements (US 20260203081 A1).</p>
+          <p><b>Certifications:</b> Project Management Professional (PMP); Certified Scrum Master; SAFe Agilist; Six Sigma Green Belt; Certified Financial Manager.</p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footnote"><span>Janardan Revuru &middot; Director of Engineering</span><span>Bengaluru, Karnataka, India 560100 &middot; janalogy.com &middot; full profile and references on request</span><span>3 / 3</span></footer>
+  </section>
+</main>
+</body>
+</html>
