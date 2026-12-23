@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Conference targets — mypages · janalogy.com</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f2ebe3;
+    --panel: #fffdfb;
+    --panel-2: #faf3ec;
+    --line: #e4d7cb;
+    --line-2: #d8c8b8;
+    --ink: #2a1d21;
+    --ink-soft: #55433f;
+    --muted: #6d5b58;
+    --accent: #1e5547;
+    --accent-ink: #1e5547;
+    --accent-soft: #e2ede9;
+    --teal: #1e5547;
+    --teal-soft: #e2ede9;
+    --purple: #742f3a;
+    --purple-soft: #f5e7e8;
+    --amber: #a97933;
+    --amber-soft: #f8eedd;
+    --shadow: 0 4px 14px rgba(48,35,25,.05);
+    --shadow-lg: 0 10px 24px rgba(48,35,25,.12);
+    --sans: "Noto Sans", "Liberation Sans", Arial, sans-serif;
+    --serif: "Noto Serif", "Liberation Serif", Georgia, serif;
+    --mono: "Liberation Mono", "DejaVu Sans Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--sans); }
+  a { color: var(--wine, #742f3a); }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+  h1, .mp-card h2, .vc h3 { font-family: var(--serif); }
+  .mp-top .wrap { padding: 9px 16px; }
+  body{background:var(--bg)}
+  .mp-top{border-bottom:1px solid var(--line);background:var(--panel)}
+  .mp-top .wrap{display:flex;justify-content:space-between;align-items:center;padding:9px 16px;max-width:1180px;margin:0 auto}
+  .mp-top .brand{font-weight:650;letter-spacing:.02em;font-size:14px}
+  .mp-top .brand a{color:inherit;text-decoration:none}
+  .mp-top .tag{font-size:12px;color:var(--muted);border:1px solid var(--line-2);border-radius:999px;padding:2px 10px}
+  main.wrap{max-width:1180px}
+  .hero{padding:24px 0 4px}
+  .hero h1{font-size:clamp(24px,3.4vw,34px);margin:0 0 6px}
+  .hero p.lede{font-size:15.5px;color:var(--ink-soft);max-width:78ch;margin:0 0 10px}
+  .hero .meta{font-size:12.5px;color:var(--muted)}
+  .hero .meta a{color:var(--accent-ink)}
+  .sum{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+  .pill{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:12.5px;color:var(--ink-soft);box-shadow:var(--shadow)}
+  .pill b{display:block;font-size:19px;color:var(--ink);line-height:1.15}
+  .pill.hot{border-color:#e2c9a0;background:#fdf8ee}
+  h2.sec{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:26px 0 10px;font-weight:650}
+  .controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0 4px}
+  .seg{display:inline-flex;border:1px solid var(--line-2);border-radius:9px;overflow:hidden;background:var(--panel)}
+  .seg button{border:0;background:transparent;padding:6px 11px;font:inherit;font-size:12.5px;color:var(--ink-soft);cursor:pointer}
+  .seg button+button{border-left:1px solid var(--line)}
+  .seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent-ink);font-weight:650}
+  .search{border:1px solid var(--line-2);border-radius:9px;padding:6px 10px;font:inherit;font-size:13px;background:var(--panel);min-width:210px}
+  .open-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+  .ocard{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:11px 13px;box-shadow:var(--shadow)}
+  .ocard .d{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .ocard .t{font-weight:650;font-size:14.5px;margin:2px 0 3px}
+  .ocard .x{font-size:12.5px;color:var(--ink-soft)}
+  .ocard .n{font-size:12px;color:#145247;background:var(--accent-soft);border-radius:999px;padding:1px 8px;display:inline-block;margin-top:6px}
+  .tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+  .mo{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 9px;min-height:74px}
+  .mo h4{margin:0 0 5px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:650}
+  .mo .ev{display:block;font-size:11.5px;line-height:1.35;color:var(--ink-soft);padding:1px 0;border-bottom:1px dotted var(--line);text-decoration:none}
+  .mo .ev:last-child{border-bottom:0}
+  .mo .ev b{color:var(--ink);font-weight:600}
+  .mo.now{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent-soft) inset}
+  .mo .ev.dead::before{content:"⏱ ";color:#9a6a09}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+  .vc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+  .vc .top{display:flex;gap:11px;align-items:flex-start}
+  .thumb{flex:0 0 auto;width:52px;height:52px;border-radius:11px;overflow:hidden}
+  .vc h3{margin:0;font-size:15.5px;line-height:1.25}
+  .vc .sub{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .b{font-size:11px;font-weight:650;letter-spacing:.03em;border-radius:999px;padding:2px 8px;white-space:nowrap}
+  .b.talk{background:var(--teal-soft);color:var(--teal)}
+  .b.paper{background:var(--purple-soft);color:var(--purple)}
+  .b.blr{background:var(--accent-soft);color:var(--accent-ink)}
+  .b.india{background:var(--amber-soft);color:var(--amber)}
+  .b.global,.b.online{background:var(--panel-2);color:var(--ink-soft)}
+  .b.open{background:#e4f3ef;color:#045c46}
+  .b.soon{background:#f8f0dd;color:#7a5408}
+  .b.rolling{background:#e2eeee;color:#0f5b5b}
+  .b.closed{background:#f0eeea;color:#8a8478}
+  .kv{font-size:12.5px;color:var(--ink-soft);line-height:1.5}
+  .kv b{color:var(--ink)}
+  .fit{font-size:12.5px;color:var(--muted);line-height:1.45}
+  .vc a.src{font-size:12px;color:var(--accent-ink);word-break:break-all}
+  table.cv{width:100%;border-collapse:collapse;font-size:12.5px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  table.cv th{text-align:left;background:var(--panel-2);color:var(--ink-soft);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;padding:8px 9px;border-bottom:1px solid var(--line);white-space:nowrap}
+  table.cv td{padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.cv tr:last-child td{border-bottom:0}
+  .hidden{display:none!important}
+  .note{font-size:12.5px;color:var(--muted);margin:8px 0 0}
+  footer.mp-foot{border-top:1px solid var(--line);margin-top:28px;padding:18px 0 40px;font-size:12.5px;color:var(--muted)}
+  @media(max-width:860px){.tl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:520px){.tl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="mp-top">
+  <div class="wrap">
+    <span class="brand"><a href="../mypages.html">← mypages</a> / conference targets</span>
+    <span class="tag">private · not indexed</span>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Conference &amp; submission targets</h1>
+    <p class="lede">Talk venues first (industry and community, Bengaluru → India → world), then research
+      venues that accept papers, then the journals. Ordered by the clock: what is accepting now comes first.
+      Fresh scan verified 23 Dec 2026 from official pages; estimates are marked.</p>
+    <div class="meta">Supersedes the 2 Oct 2026 India scan, the 27 Nov thesis-domain scan and the 4 Oct KM directory.
+      <a href="../mypages.html">mypages</a> · updated <time datetime="2026-12-23">23 Dec 2026</time></div>
+  </section>
+
+  <div class="sum" id="sum"></div>
+
+  <h2 class="sec">Accepting now — talks</h2>
+  <div class="open-strip" id="openTalks"></div>
+
+  <h2 class="sec">Accepting now — papers</h2>
+  <div class="open-strip" id="openPapers"></div>
+
+  <h2 class="sec">2027 timeline</h2>
+  <div class="tl" id="tl"></div>
+  <p class="note">⏱ marks a CFP close; plain entries are event dates. Month cells show the month the event or deadline falls in.</p>
+
+  <h2 class="sec">All targets</h2>
+  <div class="controls">
+    <div class="seg" id="segKind"><button data-v="all" aria-pressed="true">All</button><button data-v="talk">Talks</button><button data-v="paper">Papers</button></div>
+    <div class="seg" id="segRegion"><button data-v="all" aria-pressed="true">Everywhere</button><button data-v="blr">Bengaluru</button><button data-v="india">India</button><button data-v="global">Global</button><button data-v="online">Online</button></div>
+    <div class="seg" id="segStatus"><button data-v="all" aria-pressed="true">Any status</button><button data-v="open">Open now</button><button data-v="closed">Closed</button></div>
+    <input class="search" id="q" placeholder="search venue, city, theme…">
+    <div class="seg" id="segView"><button data-v="cards" aria-pressed="true">Cards</button><button data-v="table">Table</button></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div id="tableWrap" class="hidden"></div>
+
+  <footer class="mp-foot">
+    Sources: official venue pages and the Linux Foundation AI &amp; cloud-native calendars (fetched 23 Dec 2026);
+    acceptance rates from conference statistics pages for the 2025/2026 cycle and are reported, not official.
+    Review time = submission deadline → notification where both are published. Private working page — not linked, not indexed, not in sitemap.xml or llms.txt.
+  </footer>
+</main>
+
+<script src="conferences-data.js"></script>
+<script>
+const V = (window.CONF_TARGETS && window.CONF_TARGETS.venues) || [];
+const TODAY = new Date(); TODAY.setHours(0,0,0,0);
+const pd = s => { const p = String(s).split('-').map(Number); return new Date(p[0], p[1]-1, p[2]); };
+const days = s => Math.round((pd(s) - TODAY) / 86400000);
+const fmt = s => { if(!s) return '—'; const d = pd(s); return d.getDate() + ' ' + d.toLocaleString('en', {month:'short'}) + ' ' + d.getFullYear(); };
+const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const PALETTE = ['#1e6f5c','#5b3a8e','#0f6b6b','#9a6a09','#123d63','#7a3b2e','#2f5a2f','#6b2d5b'];
+function hash(s){ let h=0; for(let i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))>>>0;} return h; }
+function thumb(name, id){
+  const h = hash(id), c = PALETTE[h % PALETTE.length], c2 = PALETTE[(h>>3) % PALETTE.length];
+  const words = name.replace(/[^\w\s&]/g,'').split(/\s+/).filter(w => w.length > 2);
+  const ini = ((words[0]||'?')[0] + (words[1]||words[0]||'')[0] || '').toUpperCase();
+  return `<svg class="thumb" viewBox="0 0 52 52" role="img" aria-hidden="true"><defs><linearGradient id="g${h}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect width="52" height="52" rx="11" fill="url(#g${h})"/><text x="26" y="33" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="19" fill="#fff" opacity=".93">${esc(ini)}</text></svg>`;
+}
+function status(v){
+  if (v.cfpStatus === 'closed') return 'closed';
+  if (v.cfpStatus === 'rolling') return 'rolling';
+  if (v.cfpStatus === 'soon' || !v.cfp) return 'soon';
+  return days(v.cfp) >= 0 ? 'open' : 'closed';
+}
+function leftText(v){
+  const s = status(v);
+  if (s === 'rolling') return 'rolling — no deadline';
+  if (s === 'soon') return 'not yet open';
+  if (s === 'closed') return 'closed ' + (v.cfp ? fmt(v.cfp) : '');
+  const d = days(v.cfp); return 'closes ' + fmt(v.cfp) + ' · in ' + d + ' day' + (d === 1 ? '' : 's');
+}
+function review(v){
+  if (v.review) return v.review;
+  if (v.cfp && v.notif) { const d = Math.round((pd(v.notif) - pd(v.cfp))/86400000); if (d > 0) return d + ' d (CFP → notification)'; }
+  return '—';
+}
+function card(v){
+  const s = status(v);
+  return `<article class="vc" data-id="${esc(v.id)}">
+    <div class="top">${thumb(v.name, v.id)}
+      <div><h3>${esc(v.name)}</h3>
+        <div class="sub">${esc(fmt(v.start))}${v.end && v.end !== v.start ? ' – ' + esc(fmt(v.end)) : ''} · ${esc(v.city)}${v.country && v.country !== v.city ? ', ' + esc(v.country) : ''}</div>
+      </div></div>
+    <div class="row"><span class="b ${esc(v.kind)}">${v.kind === 'talk' ? 'talk' : 'paper'}</span>
+      <span class="b ${esc(v.region)}">${v.region === 'blr' ? 'Bengaluru' : v.region === 'india' ? 'India' : v.region === 'online' ? 'Online' : 'Global'}</span>
+      <span class="b ${s}">${s === 'open' ? 'open now' : s}</span></div>
+    <div class="kv"><b>${esc(leftText(v))}</b>${v.notif ? ' · notification ' + esc(fmt(v.notif)) : ''}</div>
+    <div class="kv">Acceptance: ${esc(v.acceptance || '—')} · Review: ${esc(review(v))}</div>
+    <div class="fit">${esc(v.theme)}</div>
+    <div class="kv">${esc(v.fit)}</div>
+    ${v.note ? `<div class="fit">${esc(v.note)}</div>` : ''}
+    <a class="src" href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.url.replace(/^https?:\/\//,''))}</a>
+  </article>`;
+}
+
+/* summary */
+const openTalks = V.filter(v => v.kind === 'talk' && status(v) === 'open');
+const openPapers = V.filter(v => v.kind === 'paper' && status(v) === 'open');
+const rolling = V.filter(v => status(v) === 'rolling');
+const next = V.filter(v => status(v) === 'open' && v.cfp).sort((a,b) => a.cfp.localeCompare(b.cfp))[0];
+document.getElementById('sum').innerHTML = [
+  ['Talk CFPs open', openTalks.length + (rolling.length ? '+' + rolling.length + ' rolling' : '')],
+  ['Paper deadlines open', openPapers.length],
+  ['Next deadline', next ? fmt(next.cfp) : '—'],
+  ['Next deadline is', next ? next.name.split('·')[0].trim().slice(0, 34) : '—'],
+  ['Dataset', V.length + ' venues'],
+  ['Scan', '23 Dec 2026']
+].map(([k,val]) => `<div class="pill"><b>${esc(val)}</b>${esc(k)}</div>`).join('');
+
+/* open-now strips */
+function strip(list, el){
+  document.getElementById(el).innerHTML = list.sort((a,b) => (a.cfp||'9').localeCompare(b.cfp||'9')).map(v =>
+    `<div class="ocard"><div class="d">${esc(v.kind === 'talk' ? 'talk' : 'paper')} · ${esc(v.region)}</div>
+      <div class="t">${esc(v.name)}</div>
+      <div class="x">${esc(v.city)} · ${esc(fmt(v.start))}</div>
+      <div class="n">${esc(leftText(v))}</div></div>`).join('');
+}
+strip(openTalks, 'openTalks');
+strip(openPapers, 'openPapers');
+
+/* timeline: Dec 2026 - Dec 2027, 6 per row */
+const months = [];
+for (let y = 2026; y <= 2027; y++) for (let m = 0; m < 12; m++) {
+  if (y === 2026 && m < 11) continue;   // start December 2026
+  if (y === 2027 && m > 11) continue;
+  months.push([y, m]);
+}
+document.getElementById('tl').innerHTML = months.map(([y, m]) => {
+  const label = new Date(y, m, 1).toLocaleString('en', {month: 'short', year: '2-digit'});
+  const now = (TODAY.getFullYear() === y && TODAY.getMonth() === m);
+  const items = [];
+  V.forEach(v => {
+    if (v.cfp && v.cfp !== '' && status(v) !== 'closed') {
+      const d = pd(v.cfp);
+      if (d.getFullYear() === y && d.getMonth() === m) items.push({d: v.cfp, t: 'deadline: ' + v.name, cls: 'dead'});
+    }
+    const e = pd(v.start);
+    if (e.getFullYear() === y && e.getMonth() === m) items.push({d: v.start, t: v.name, cls: ''});
+  });
+  items.sort((a,b) => a.d.localeCompare(b.d));
+  return `<div class="mo ${now ? 'now' : ''}"><h4>${esc(label)}</h4>` +
+    items.map(i => `<span class="ev ${i.cls}"><b>${esc(pd(i.d).getDate())}</b> ${esc(i.t.length > 44 ? i.t.slice(0,42) + '…' : i.t)}</span>`).join('') + '</div>';
+}).join('');
+
+/* filters */
+const state = { kind: 'all', region: 'all', st: 'all', q: '', view: 'cards' };
+function apply(){
+  let list = V.filter(v =>
+    (state.kind === 'all' || v.kind === state.kind) &&
+    (state.region === 'all' || v.region === state.region) &&
+    (state.st === 'all' || (state.st === 'open' ? (status(v) === 'open' || status(v) === 'rolling') : status(v) === 'closed')) &&
+    (!state.q || (v.name + ' ' + v.city + ' ' + v.theme + ' ' + v.fit).toLowerCase().includes(state.q))
+  );
+  list.sort((a,b) => a.start.localeCompare(b.start));
+  document.getElementById('grid').innerHTML = list.map(card).join('') || '<p class="note">No venues match.</p>';
+  document.getElementById('grid').classList.toggle('hidden', state.view !== 'cards');
+  document.getElementById('tableWrap').classList.toggle('hidden', state.view !== 'table');
+  const rows = list.map(v => `<tr>
+    <td><b>${esc(v.name)}</b><div class="note">${esc(v.city)}</div></td>
+    <td>${esc(v.kind)}</td><td>${esc(v.region)}</td>
+    <td>${esc(status(v))}</td>
+    <td>${v.cfp ? esc(fmt(v.cfp)) : '—'}</td>
+    <td>${v.notif ? esc(fmt(v.notif)) : '—'}</td>
+    <td>${esc(fmt(v.start))}</td>
+    <td>${esc(v.acceptance || '—')}</td>
+    <td>${esc(review(v))}</td>
+    <td><a href="${esc(v.url)}" target="_blank" rel="noopener">link</a></td></tr>`).join('');
+  document.getElementById('tableWrap').innerHTML = `<table class="cv"><thead><tr>
+    <th>Venue</th><th>Kind</th><th>Region</th><th>Status</th><th>CFP / speaker deadline</th><th>Notification</th>
+    <th>Event</th><th>Acceptance</th><th>Review time</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+function seg(el, key){
+  document.getElementById(el).addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    [...e.currentTarget.querySelectorAll('button')].forEach(x => x.setAttribute('aria-pressed', x === b));
+    state[key] = b.dataset.v; apply();
+  });
+}
+seg('segKind','kind'); seg('segRegion','region'); seg('segStatus','st'); seg('segView','view');
+document.getElementById('q').addEventListener('input', e => { state.q = e.target.value.toLowerCase(); apply(); });
+apply();
+</script>
+</body>
+</html>

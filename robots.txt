@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Private working pages (not linked from any public page)
+Disallow: /mypages
+Disallow: /mypages.html
