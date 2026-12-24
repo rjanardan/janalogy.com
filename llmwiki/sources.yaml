@@ -379,3 +379,37 @@ sources:
     kind: secondary
     published: 2026
     retrieved: 2026-12-16
+
+  # --- Inside LLMs ---
+
+  gemma-4-model-card:
+    title: "Gemma 4 model card"
+    org: Gemma Team, Google DeepMind
+    url: https://gemma.ai/models/gemma-4/model-card/
+    kind: primary
+    published: null
+    retrieved: 2026-12-24
+
+  lmstudio-labels:
+    title: "Localization strings (en/config.json)"
+    org: LM Studio
+    url: https://github.com/lmstudio-ai/localization/blob/main/en/config.json
+    kind: primary
+    published: null
+    retrieved: 2026-12-24
+
+  llama-server-docs:
+    title: "llama-server documentation (tools/server)"
+    org: ggml-org/llama.cpp
+    url: https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+    kind: primary
+    published: null
+    retrieved: 2026-12-24
+
+  vulkanised-coopmat:
+    title: "Machine Learning in Vulkan with Cooperative Matrix 2 (Vulkanised 2025)"
+    org: J. Bolz, NVIDIA
+    url: https://www.vulkan.org/user/pages/09.events/vulkanised-2025/T47-Jeff-Bolz-NVIDIA.pdf
+    kind: primary
+    published: 2025
+    retrieved: 2026-12-24

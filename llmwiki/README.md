@@ -1,12 +1,14 @@
-# llmwiki — an LLM-maintained knowledge wiki for platform engineering
+# llmwiki — an LLM-maintained knowledge wiki: platform engineering and inside LLMs
 
-**Read the wiki as a website: https://rjanardan.github.io/llmwiki/** (GitHub Pages, built from `docs/`).
+**Read the wiki as a website: https://janalogy.com/llmwiki/docs/** (GitHub Pages, built from `docs/`).
 
 A Karpathy-style **LLM Wiki**: a git repository of interlinked markdown pages that an LLM agent builds and maintains, sitting between you and the raw sources. Read it in Obsidian, GitHub, or any editor. Cross-references are already there; contradictions are flagged; the synthesis reflects every source ingested.
 
 The pattern comes from Andrej Karpathy's [LLM Wiki gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). The format borrows the load-bearing conventions of Google's [Open Knowledge Format v0.3](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md) so the same files can later be exported as a knowledge bundle without rewriting them.
 
-**First edition: platform engineering** — two layers over one domain. The technical layer covers infrastructure, site reliability, DevOps, cloud management, Kubernetes and observability through 13 workflows. The leadership layer covers what a director of platform engineering is accountable for: operating model, budget and unit economics, organisation and skills, vendor strategy, roadmap, governance and risk, executive reporting, adoption and ROI, AI strategy, sourcing, multi-cloud, transformation — plus a neutral question-and-answer briefing for director-level discussions. Later domains (AI, LLMs, AGI, knowledge formats) are added as new `pages/<domain>/` trees, not as edits to this one.
+**First edition: platform engineering** — two layers over one domain. The technical layer covers infrastructure, site reliability, DevOps, cloud management, Kubernetes and observability through 13 workflows. The leadership layer covers what a director of platform engineering is accountable for: operating model, budget and unit economics, organisation and skills, vendor strategy, roadmap, governance and risk, executive reporting, adoption and ROI, AI strategy, sourcing, multi-cloud, transformation — plus a neutral question-and-answer briefing for director-level discussions.
+
+**Second topic, open: Inside LLMs** — explainer articles on how large and small language models work and how they are served and tuned. It sits at the same level as platform engineering in the catalog: `pages/inside-llms/`, type `Article`, images in `pages/inside-llms/assets/`. First article: *Concepts and tunable parameters in LM Studio*. Later topics are added as new `pages/<domain>/` trees, not as edits to existing ones.
 
 ## Public repository: what is never in it
 
@@ -34,9 +36,10 @@ The test applied to every sentence: *could a stranger with only the cited URLs h
 | Tools | 10 | `pages/tools/` — Kubernetes, Terraform, Argo CD, Backstage, Prometheus and Grafana, OpenTelemetry, Crossplane, Kyverno, Vault, Datadog |
 | Companies | 10 | `pages/companies/` — Google Cloud, AWS, Azure, Red Hat, HashiCorp, Dynatrace, PagerDuty, Resolve AI, Traversal, Port |
 | Outlook | 1 | `pages/outlook/outlook-next-3-4-months.md` — the quarter's cross-workflow forecast, with confidence and falsifiers |
-| Sources | 47 | `sources.yaml` registry; 22 captured in `raw/articles/` with SHA-256 |
+| Inside LLMs | 1 | `pages/inside-llms/` — Concepts and tunable parameters in LM Studio (images in `pages/inside-llms/assets/`) |
+| Sources | 51 | `sources.yaml` registry; 22 captured in `raw/articles/` with SHA-256 |
 
-Every content page has the same shape: **what exists today**, then how AI changes it, research in progress, companies piloting, funding and market, what to expect in the next 3–4 months (to April 2027), and open questions. The `leadership-briefing` page is the exception: a numbered question-and-answer set grouped by theme, each answer short with evidence and a link.
+Every content page in the Platform Engineering topic has the same shape: **what exists today**, then how AI changes it, research in progress, companies piloting, funding and market, what to expect in the next 3–4 months (to April 2027), and open questions. The `leadership-briefing` page is the exception: a numbered question-and-answer set grouped by theme, each answer short with evidence and a link. Pages in **Inside LLMs** (`type: Article`) use their own contract: what the article covers, one section per concept or settings group with an image and a table, what to change first, and open questions.
 
 ## Repository layout
 
@@ -49,7 +52,7 @@ index.md             generated catalog of every page with a one-line summary
 graph.json           generated nodes + edges (relations and wikilinks), for tooling
 log.md               append-only history of ingests, edits, lint passes
 raw/articles/        immutable captures of key sources, with sha256
-pages/               the wiki: workflows, capabilities, tools, companies, outlook
+pages/               the wiki: workflows, capabilities, tools, companies, outlook (Platform Engineering); inside-llms (Inside LLMs)
 scripts/             build_index.py, lint.py, search.py (stdlib only, no dependencies)
 skills/              the reusable skill for generating this kind of wiki in a new domain
 ```
@@ -107,7 +110,7 @@ The build was commissioned without answers to five scoping questions, so these d
 
 ## Publishing as a website (GitHub Pages)
 
-Live at **https://rjanardan.github.io/llmwiki/** (Pages source: branch `main`, folder `/docs`). GitHub Pages runs Jekyll, which turns any `.md` with YAML front matter into `.html`; wikilinks are not supported by Jekyll, so the site is built from a converted copy.
+Live at **https://janalogy.com/llmwiki/docs/** (served from this folder inside the `janalogy.com` repository; Pages builds the whole repository from `main` / root). GitHub Pages runs Jekyll, which turns any `.md` with YAML front matter into `.html`; wikilinks are not supported by Jekyll, so the site is built from a converted copy.
 
 ```bash
 python3 scripts/build_pages.py    # writes docs/ from pages/, index.md, README.md, SCHEMA.md, AGENTS.md

@@ -69,3 +69,12 @@
 - Local folder moved from `~/github/llmwiki` to `~/github/janalogy.com/llmwiki` and is now tracked inside the portfolio repository; the nested `.git` was removed, so the portfolio repository is the source of truth for this copy
 - Paths inside the wiki (`pages/`, `docs/`, `scripts/`, `raw/`) are unchanged; `python3 scripts/build_pages.py` still rebuilds `docs/`
 - The earlier standalone repository `rjanardan/llmwiki` stays on GitHub as the record of the first edition
+
+## [2026-12-24] create | Topic: Inside LLMs, first article
+- New peer topic **Inside LLMs** in `pages/inside-llms/`, type `Article`; first article `concepts-and-tunable-parameters-in-lm-studio` with 8 LM Studio screenshots in `pages/inside-llms/assets/`
+- `scripts/build_index.py`: `TOPICS` is now the topic-to-type mapping (Platform Engineering: Workflow, Capability, Leadership, Tool, Company, Outlook; Inside LLMs: Article); `index.md` prints one H2 per topic and H3 per type, titled "LLM Wiki"; build date now taken from the system clock
+- `scripts/lint.py`: tags `article llm slm local-inference quantization kv-cache` added to `TAGS`; linter date from system clock
+- `scripts/build_pages.py`: site title now "LLM Wiki"; non-Markdown files under `pages/` are copied into `docs/` so article images are served
+- `SCHEMA.md`: topic line, directory layout, Article type and section contract, `related-to` edge, taxonomy (34 -> 40 tags), `## Topic: Inside LLMs`, rewritten "Adding a new topic"
+- `README.md`: second-topic paragraph, content table row, layout line, Article exception
+- `sources.yaml`: 4 sources added - `gemma-4-model-card`, `lmstudio-labels`, `llama-server-docs`, `vulkanised-coopmat`

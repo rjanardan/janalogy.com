@@ -21,12 +21,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from build_index import parse_frontmatter, load_pages, SECTIONS  # noqa: E402
 
-TODAY = datetime.date(2026, 12, 16)
+TODAY = datetime.date.today()
 REQUIRED = ["title", "type", "slug", "summary", "created", "updated", "status", "tags", "sources"]
 TAGS = set("""workflow capability tool company outlook kubernetes gitops infrastructure-as-code observability telemetry
 aiops ai-sre sre incident finops cost security identity secrets policy networking portal catalog ai gpu funding vendor
 cloud open-source lifecycle upgrade reliability developer-experience platform
-leadership strategy governance budget org-design sourcing risk transformation sovereignty roi briefing""".split())
+leadership strategy governance budget org-design sourcing risk transformation sovereignty roi briefing
+article llm slm local-inference quantization kv-cache""".split())
 
 
 def load_source_ids():

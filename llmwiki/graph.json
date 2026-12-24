@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-24",
  "nodes": [
   {
    "slug": "ai-workload-onboarding",
@@ -1122,6 +1122,25 @@
     "finops-2026",
     "emergen-platform-market",
     "cncf-heterogeneous"
+   ]
+  },
+  {
+   "slug": "concepts-and-tunable-parameters-in-lm-studio",
+   "type": "Article",
+   "path": "pages/inside-llms/concepts-and-tunable-parameters-in-lm-studio.md",
+   "tags": [
+    "article",
+    "llm",
+    "slm",
+    "local-inference",
+    "quantization",
+    "kv-cache"
+   ],
+   "sources": [
+    "gemma-4-model-card",
+    "lmstudio-labels",
+    "llama-server-docs",
+    "vulkanised-coopmat"
    ]
   }
  ],
@@ -3800,6 +3819,42 @@
    "from": "outlook-next-3-4-months",
    "type": "wikilink",
    "to": "platform-upgrade",
+   "resolved": true
+  },
+  {
+   "from": "concepts-and-tunable-parameters-in-lm-studio",
+   "type": "related-to",
+   "to": "ai-workload-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "concepts-and-tunable-parameters-in-lm-studio",
+   "type": "related-to",
+   "to": "capacity-planning",
+   "resolved": true
+  },
+  {
+   "from": "concepts-and-tunable-parameters-in-lm-studio",
+   "type": "wikilink",
+   "to": "ai-workload-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "concepts-and-tunable-parameters-in-lm-studio",
+   "type": "wikilink",
+   "to": "capacity-planning",
+   "resolved": true
+  },
+  {
+   "from": "concepts-and-tunable-parameters-in-lm-studio",
+   "type": "wikilink",
+   "to": "ai-workload-onboarding",
+   "resolved": true
+  },
+  {
+   "from": "concepts-and-tunable-parameters-in-lm-studio",
+   "type": "wikilink",
+   "to": "capacity-planning",
    "resolved": true
   }
  ]

@@ -1,5 +1,5 @@
-title: LLM Wiki — Platform Engineering
-description: An LLM-maintained knowledge wiki for platform engineering (Karpathy pattern, OKF-shaped).
+title: LLM Wiki
+description: An LLM-maintained knowledge wiki: platform engineering and inside LLMs (Karpathy pattern, OKF-shaped).
 theme: minima
 plugins:
   - jekyll-relative-links

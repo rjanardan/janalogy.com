@@ -2,7 +2,7 @@
 
 This file is the contract an agent follows when maintaining this wiki. It is the analogue of `CLAUDE.md` / `AGENTS.md` in Karpathy's pattern, with one addition from Google's Open Knowledge Format (OKF): typed pages and typed edges, so the same files can later be exported as a knowledge bundle without re-reading them.
 
-Domain: **platform engineering** (infrastructure, site reliability, DevOps, cloud management, Kubernetes, observability). The wiki is expected to grow by domain: add a new domain under `pages/` and a new SCHEMA section, do not rewrite this one.
+The wiki holds two peer topics: **platform engineering** (infrastructure, site reliability, DevOps, cloud management, Kubernetes, observability) and **Inside LLMs** (how large and small language models work, how they are served and tuned). Every topic is a `pages/` tree with its own SCHEMA section; add a new topic the same way, do not rewrite an existing one.
 
 Spec sources this schema borrows from:
 - Karpathy's LLM Wiki gist: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
@@ -28,7 +28,10 @@ pages/leadership/    13  director-level operating model, money, risk, people, st
 pages/tools/         10  products and open-source projects
 pages/companies/     10  organisations building or buying the above
 pages/outlook/        1  cross-workflow forecast for the quarter
+pages/inside-llms/    1  Inside LLMs topic: explainer articles (type Article), images beside them in assets/
 ```
+
+The first six directories belong to the **Platform Engineering** topic; `pages/inside-llms/` is the first directory of the **Inside LLMs** topic. `scripts/build_index.py` carries the topic-to-type mapping (`TOPICS`) and prints one catalog section per topic, so the two topics sit at the same level in `index.md`.
 
 `pages/leadership/` is the management layer for the same domain: it answers the questions a director of platform engineering is accountable for (operating model, budget and unit economics, organisation and skills, vendor and build-versus-buy, roadmap and prioritisation, governance and risk, executive reporting, adoption and ROI, AI strategy, sourcing and managed services, multi-cloud and sovereignty, transformation programme) and adds one neutral `leadership-briefing` page: twenty-two director-level questions with short sourced answers and links. The briefing is industry-level and public-facing by design — no curriculum vitae material, no interview framing, no personal references.
 
@@ -39,7 +42,7 @@ A page lives in exactly one directory; the directory is determined by `type`.
 ```yaml
 ---
 title: "Platform upgrade: versions, nodes and hardware refresh"   # quote if it contains ": "
-type: Workflow                 # Workflow | Capability | Leadership | Tool | Company | Outlook
+type: Workflow                 # Workflow | Capability | Leadership | Tool | Company | Outlook | Article
 slug: platform-upgrade         # must equal the filename without .md, unique across the wiki
 summary: "One sentence, used as the index line and the page's lead quote."
 created: 2026-12-16
@@ -73,14 +76,15 @@ Frozen. New edge types must be added here first, with a `log.md` entry.
 | `follows` | Workflow → Workflow | comes later in the lifecycle |
 | `competes-with` | Tool/Company → Tool/Company | overlapping product |
 | `synthesises` | Outlook → any | page is an input to the forecast |
+| `related-to` | any ↔ any | see-also link across topics; symmetric, carries no dependency meaning |
 
 Mirror rule: `uses`/`used-by` and `depends-on`/`used-by` pairs are one relationship; a consumer counting edges should collapse them.
 
 ## Tag taxonomy
 
-Frozen list (34). Add here before use; the linter rejects anything else.
+Frozen list (40). Add here before use; the linter rejects anything else.
 
-`workflow` `capability` `leadership` `tool` `company` `outlook` · `kubernetes` `gitops` `infrastructure-as-code` `observability` `telemetry` `aiops` `ai-sre` `sre` `incident` `finops` `cost` `security` `identity` `secrets` `policy` `networking` `portal` `catalog` `ai` `gpu` `funding` `vendor` `cloud` `open-source` `lifecycle` `upgrade` `reliability` `developer-experience` `platform` · `strategy` `governance` `budget` `org-design` `sourcing` `risk` `transformation` `sovereignty` `roi` `briefing`
+`workflow` `capability` `leadership` `tool` `company` `outlook` · `kubernetes` `gitops` `infrastructure-as-code` `observability` `telemetry` `aiops` `ai-sre` `sre` `incident` `finops` `cost` `security` `identity` `secrets` `policy` `networking` `portal` `catalog` `ai` `gpu` `funding` `vendor` `cloud` `open-source` `lifecycle` `upgrade` `reliability` `developer-experience` `platform` · `strategy` `governance` `budget` `org-design` `sourcing` `risk` `transformation` `sovereignty` `roi` `briefing` · `article` `llm` `slm` `local-inference` `quantization` `kv-cache`
 
 ## Section contract
 
@@ -102,6 +106,8 @@ Company: `## What it is` · `## Where AI sits in the product` · `## Pilots and 
 Leadership pages use the same seven headings as Workflow/Capability, with the leadership lens: what a director owns today (operating model, money, controls, people), where AI changes that, research and frameworks, named pilots, budget and market context, the next 3-4 months, open questions. They cite frameworks (CNCF Platforms White Paper, maturity model, Team Topologies, NIST AI 600-1, DORA, FinOps, Flexera, Gartner) and stay at industry level — no organisation-specific or personal material.
 
 The `leadership-briefing` page is the exception to the section contract: it is a question-and-answer page (grouped by theme, questions numbered, answers short with a source and a link), plus "What a strong answer includes" and "Where these answers come from".
+
+Article (Inside LLMs): `## What this covers` · body sections named by the article, usually one per settings group or concept, each with its image and a table · `## What to change first` (the short actionable list) · `## Open questions` · `## Sources` · `## Related pages`. Images live in `pages/inside-llms/assets/` and are referenced with a relative path (`assets/<name>.png`); the page builder copies that folder into `docs/` verbatim.
 
 Outlook pages replace 1-6 with: corpus summary, forecast table with confidence, what would change the picture, money, what the outlook refuses to claim, questions to carry forward.
 
@@ -151,13 +157,20 @@ This repository is public and is published as a website. The maintainer's privat
 | Rebuild | `python3 scripts/build_index.py` then `python3 scripts/lint.py` (both must be clean before a commit) |
 | Export | `graph.json` is the current export; OKF bundle export is a later step (see README) |
 
-## Adding a new domain (AI, LLMs, AGI, knowledge formats, …)
+## Topic: Inside LLMs
 
-1. Add `pages/<domain>/` with the same five types, or a domain-specific type added to `type` in this file and to `DIR_BY_TYPE` in `scripts/build_index.py`.
-2. Add the domain's tags to the taxonomy; do not reuse platform-engineering tags for unrelated concepts.
-3. Add a short `## Domain: <name>` section to this SCHEMA stating the spine (workflows) and the sources of record.
-4. Keep `sources.yaml` global; prefix ids with the domain when names would collide (`cncf-…`, `neurips-…`).
-5. Rebuild and lint. A new domain that leaves the linter clean needs no other wiring.
+Spine: the model itself and its serving path — what the file is (architecture, quantization, GGUF), how it is held in memory (context, KV cache, offload), how tokens are chosen (sampling, thinking budget, structured output), and how local runtimes and providers expose those knobs. Pages are explainer articles (type `Article`) written from primary sources: model cards and technical reports, engine documentation and source (llama.cpp, LM Studio label strings), API-reference pages.
+
+Sources of record for this topic: the Gemma 4 model card and technical report (arXiv:2607.02770), LM Studio's published localization strings and docs, and the llama.cpp `tools/server` documentation. Vendor claims are labelled; measurements taken on one machine are labelled as such and never stated as general performance.
+
+## Adding a new topic (AI, AGI, knowledge formats, …)
+
+1. Add `pages/<domain>/` with a type for its pages; register the type in `TOPICS` in `scripts/build_index.py` (topic name, type, directory, heading) so the catalog prints it as a peer topic, and add the type to `SECTIONS` consumers only if they need the flat list.
+2. Add the domain's tags to the taxonomy and to `TAGS` in `scripts/lint.py`; do not reuse platform-engineering tags for unrelated concepts.
+3. Add a short `## Topic: <name>` section to this SCHEMA stating the spine and the sources of record.
+4. Keep `sources.yaml` global; prefix ids with the domain when names would collide (`cncf-…`, `gemma-…`).
+5. Images referenced by pages live in `pages/<domain>/assets/` and use relative paths; `scripts/build_pages.py` copies them into `docs/`.
+6. Rebuild and lint. A new topic that leaves the linter clean needs no other wiring.
 
 ## Converting to an OKF bundle later
 

@@ -18,8 +18,8 @@ OUT = os.path.join(ROOT, "docs")
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from build_index import load_pages, parse_frontmatter, SECTIONS  # noqa: E402
 
-CONFIG = """title: LLM Wiki — Platform Engineering
-description: An LLM-maintained knowledge wiki for platform engineering (Karpathy pattern, OKF-shaped).
+CONFIG = """title: LLM Wiki
+description: An LLM-maintained knowledge wiki: platform engineering and inside LLMs (Karpathy pattern, OKF-shaped).
 theme: minima
 plugins:
   - jekyll-relative-links
@@ -101,17 +101,27 @@ def main():
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         open(dst, "w", encoding="utf-8").write(convert(raw, p["_path"]))
 
+    # static assets under pages/ (images referenced by pages) are copied verbatim
+    for base, dirs, files in os.walk(os.path.join(ROOT, "pages")):
+        for fn in files:
+            if fn.endswith(".md"):
+                continue
+            src = os.path.join(base, fn)
+            dst = os.path.join(OUT, os.path.relpath(src, ROOT))
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copy2(src, dst)
+
     # catalog as the home page, with a pointer to the about page
     idx = open(os.path.join(ROOT, "index.md"), encoding="utf-8").read()
     idx = idx.replace("> Last built:", "> [About this wiki](about.md) · [Rules and conventions](SCHEMA.md) · Last built:", 1)
     idx = re.sub(r"^# .*?\n", "", idx, count=1)
-    fm = '---\ntitle: "LLM Wiki — Platform Engineering"\n---\n\n'
+    fm = '---\ntitle: "LLM Wiki"\n---\n\n'
     open(os.path.join(OUT, "index.md"), "w", encoding="utf-8").write(fm + convert(idx, "index.md"))
 
     # README as the about page
     readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
     readme = re.sub(r"^# .*?\n", "", readme, count=1)
-    about_fm = '---\ntitle: "About this wiki"\npermalink: /about/\n---\n\n'
+    about_fm = '---\ntitle: "About this wiki"\n---\n\n'
     open(os.path.join(OUT, "about.md"), "w", encoding="utf-8").write(about_fm + convert(readme, "about.md"))
 
     # conventions visible on the site

@@ -43,7 +43,7 @@ The linter fails on local-path and credential patterns in tracked markdown. It a
 
 ## The published site
 
-The website (https://rjanardan.github.io/llmwiki/) is generated from `docs/`, which is built by `scripts/build_pages.py` from `pages/`, `index.md`, `README.md`, `SCHEMA.md` and `AGENTS.md` (wikilinks converted to relative links; `raw/`, `scripts/`, `skills/`, `sources.yaml` excluded). After editing any page, run `python3 scripts/build_pages.py` and commit `docs/` with the change; do not edit `docs/` by hand.
+The website (https://janalogy.com/llmwiki/docs/) is generated from `docs/`, which is built by `scripts/build_pages.py` from `pages/`, `index.md`, `README.md`, `SCHEMA.md` and `AGENTS.md` (wikilinks converted to relative links; `raw/`, `scripts/`, `skills/`, `sources.yaml` excluded). After editing any page, run `python3 scripts/build_pages.py` and commit `docs/` with the change; do not edit `docs/` by hand.
 
 ## If you are publishing a site (GitHub Pages)
 
