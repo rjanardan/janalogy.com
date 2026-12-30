@@ -109,7 +109,7 @@
   .refs { display: grid; grid-template-columns: 1fr 1fr; gap: 1px 12px; font-size: 6.65pt; line-height: 1.26; }
   .refs p { margin: 0; }
   .footnote { display: flex; justify-content: space-between; gap: 10px; margin-top: 4px; padding-top: 3px; border-top: 1px solid var(--line); color: var(--muted); font-size: 6.7pt; }
-  .small { font-size: 7.35pt; line-height: 1.33; color: var(--muted); }
+  .small { font-size: 6.65pt; line-height: 1.26; color: var(--muted); }
   .p3 { font-size: 7.55pt; line-height: 1.26; }
   .p3 li { margin: 1px 0; }
   .p3 .sec-h h2 { font-size: 9.9pt; }
@@ -124,6 +124,9 @@
     html, body { background: #fff; }
     main { width: auto; margin: 0; padding: 0; box-shadow: none; }
   }
+
+  section { display: flex; flex-direction: column; min-height: 274mm; }
+  .pfoot, .footnote { margin-top: auto; }
 </style>
 </head>
 <body>
@@ -140,7 +143,7 @@
       <div>
         <p class="eyebrow">Director of Engineering &middot; Platform, reliability and enterprise infrastructure</p>
         <h1>Janardan Revuru</h1>
-        <p class="headline">Distributed systems <span>&middot;</span> Storage and data protection <span>&middot;</span> Five-nines HA/DR <span>&middot;</span> Observability and security <span>&middot;</span> Team building</p>
+        <p class="headline">Teams 2&rarr;100 <span>&middot;</span> 0&rarr;1 products <span>&middot;</span> 3x delivery velocity <span>&middot;</span> AI adoption at enterprise scale</p>
         <p class="contact">
           Bengaluru, Karnataka, India 560100 &nbsp;&middot;&nbsp; +91 8050780608 &nbsp;&middot;&nbsp; +91 8884475000 &nbsp;&middot;&nbsp; <a href="mailto:janardan.revuru@gmail.com">janardan.revuru@gmail.com</a><br>
           <a href="https://linkedin.com/in/rjanardan">linkedin.com/in/rjanardan</a> &nbsp;&middot;&nbsp; <a href="https://janalogy.com">janalogy.com</a>
@@ -156,13 +159,13 @@
     <div class="stats">
       <div class="stat"><b>R&amp;D</b><span>Platform, Hybrid Cloud, Data, Server, Storage, networking</span></div>
       <div class="stat"><b>5-nines</b><span>HA/DR clusters spanning sites on HP-UX and Linux (HPE Serviceguard)</span></div>
-      <div class="stat"><b>3</b><span>version-1.0 enterprise products across HPE, Dell and Tasman Networks</span></div>
+      <div class="stat"><b>3</b><span>0&rarr;1 enterprise products across Dell, HPE and Tasman Networks</span></div>
       <div class="stat"><b>2 &rarr; 100</b><span>Bengaluru team over 9.8 years; 60 led directly across global locations</span></div>
       <div class="stat"><b>600 / 3x</b><span>engineers moved to agentic workflows, 540 outside my line; 3x delivery velocity, +30% engagement</span></div>
       <div class="stat"><b>50% / 80%</b><span>support cases down; mean time to resolve down 80%</span></div>
       <div class="stat"><b>30%</b><span>support-cost reduction from machine-learning models in production</span></div>
       <div class="stat"><b>3+1</b><span>patents: cybersecurity, job scheduling and user experience</span></div>
-      <div class="stat"><b>22,500+</b><span>technologists across three community forums; 100+ events over 11 years</span></div>
+      <div class="stat"><b>&lt;5% &rarr; &gt;50%</b><span>adoption of the modernised management console across PowerProtect DD customers in four years</span></div>
       <div class="stat"><b>PhD</b><span>Artificial Intelligence, expected 2028; M.Tech Data Science, BITS Pilani</span></div>
     </div>
 
@@ -190,7 +193,7 @@
       </div>
       <div class="scard">
         <h3>High availability and resilience</h3>
-        <p>Distributed five-nines HA/DR clusters spanning sites: HPE Serviceguard graphical user interface, Metrocluster, extended-distance cluster and toolkit across HP-UX and Linux; business-continuity configurations; SLOs, error budgets, incident management and alerting; customer experience and operational-cost ownership.</p>
+        <p>Distributed five-nines HA/DR clusters spanning sites: HPE Serviceguard manageability, Metrocluster, extended-distance cluster and toolkit across HP-UX and Linux; business-continuity configurations; SLOs, error budgets, incident management and alerting; customer experience and operational-cost ownership.</p>
       </div>
       <div class="scard">
         <h3>Telemetry, data and security</h3>
@@ -224,7 +227,7 @@
       </div>
       <div class="row">
         <div class="when">Mar 2011 to Dec 2016</div>
-        <div class="what"><b>Hewlett Packard Enterprise</b> <span class="co">| Engineering Manager</span><p>Owned Manageability Engineering for HPE Serviceguard: graphical user interface, Metrocluster, extended-distance cluster and toolkit across HP-UX and Linux, with customer experience and operational cost for distributed five-nines high-availability and disaster-recovery clusters.</p></div>
+        <div class="what"><b>Hewlett Packard Enterprise</b> <span class="co">| Engineering Manager</span><p>Owned Manageability Engineering for HPE Serviceguard: clustering, Metrocluster, extended-distance cluster and toolkit across HP-UX and Linux, with customer experience and operational cost for distributed five-nines high-availability and disaster-recovery clusters.</p></div>
       </div>
       <div class="row">
         <div class="when">Feb 2011 to Jan 1997</div>
@@ -236,10 +239,10 @@
       <div class="sec-h"><span class="num">02</span><h2>Platform, storage and reliability engineering</h2><span class="side">Control plane to customer outcome</span></div>
       <div class="two">
         <ul>
-          <li><b>As Manageability Engineering Manager for HPE Serviceguard,</b> owned the graphical user interface, Metrocluster, extended-distance cluster and toolkit across HP-UX and Linux; owned customer experience and operational cost reduction of distributed five-nines HA/DR clusters spanning sites, including business-continuity configurations.</li>
-          <li><b>Led manageability control-path engineering that other teams build on:</b> REST API infrastructure, database services, time-series, an Istio gateway, job sequencing and orchestration services, and alert simulation tooling.</li>
-          <li><b>Led engineering for management and supportability software</b> across enterprise data-protection appliances and distributed storage systems: file, block and object storage, storage tiers, backup and recovery, appliance serviceability, security, REST APIs, graphical user interface, microservices and observability.</li>
-          <li><b>At Dell,</b> responsible for system management of a distributed Kubernetes-based data-protection product; used Artificial Intelligence to bring graphical-interface delivery in by 6 months, enabling early customer demos and timely product decisions. Led Data Domain Virtual Edition API-based life-cycle management in Google Cloud, AWS and Azure, automated via Ansible playbooks for SAP customers (Infrastructure as Code in practice).</li>
+          <li><b>Led the engineering of PowerProtect DD manageability and workflow redesign</b> &mdash; management-console adoption from <b>under 5% to over 50%</b> in four years, box-to-first-backup cut from <b>4 hours to 30 minutes</b> and cognitive load down <b>80%</b> in usability measurement through a first-run setup holding only first-backup-critical steps &mdash; and was <b>engineering leader for the North Star manageability redesign</b> on the next-generation scale-out Data Domain (2023 to 2026): navigation and distributed-system first-run setup for networking, security and troubleshooting on the Dell design system, standardising workflows across Dell ISG products.</li>
+          <li><b>Earlier at HPE (2011 to 2016):</b> manageability engineering for five-nines HA/DR clusters spanning sites &mdash; Metrocluster, extended-distance cluster and toolkit management across HP-UX and Linux, with customer-experience and operational-cost ownership, including business-continuity configurations.</li>
+          <li><b>Led engineering for management and supportability software</b> across enterprise data-protection appliances and distributed storage systems: file, block and object storage, storage tiers, backup and recovery, appliance serviceability, security, REST APIs, manageability services, microservices and observability.</li>
+          <li><b>At Dell,</b> responsible for system management of a distributed Kubernetes-based data-protection product; used Artificial Intelligence to bring the management-console delivery in by 6 months, enabling early customer demos and timely product decisions. Led Data Domain Virtual Edition API-based life-cycle management in Google Cloud, AWS and Azure, automated via Ansible playbooks for SAP customers (Infrastructure as Code in practice).</li>
           <li><b>Delivered appliance supportability and serviceability</b> for the PowerProtect DD backup and recovery appliance; worked in the storage layer of the next-generation scale-out Data Domain platform: managing disks and running performance measurement across all-flash systems.</li>
         </ul>
         <ul>
@@ -247,7 +250,7 @@
           <li><b>Owned the soundness of the monitoring data lifecycle from collect to serve,</b> built on verified production cadence: performance sampled every 5 minutes, end-to-end call tracing at 1-second unsampled intervals, 2-year retention, and a security posture that ingests only system metadata over encrypted secure remote-connectivity, with no workload payloads or consumer PII.</li>
           <li><b>Built and deployed machine-learning models into production data-protection appliances:</b> capacity projection using AutoML, and machine-learning-driven support-cost reduction of 30%.</li>
           <li><b>Led the next-generation scale-out product,</b> incorporating OpenTelemetry-based observability across the platform for telemetry, tracing and monitoring.</li>
-          <li><b>Led the engineering side of user experience and interface for three version-1.0 enterprise products</b> across Hewlett Packard Enterprise, Dell and Tasman Networks: simplifying underlying complexity, one design system across the portfolio, and API-first compliance (OpenAPI, Redfish); co-inventor on three granted patents and one published application.</li>
+          <li><b>Led engineering for the manageability layer of three 0&rarr;1 enterprise products</b> across Dell, Hewlett Packard Enterprise and Tasman Networks, from first release to general availability; API-first compliance (OpenAPI, Redfish); co-inventor on three granted patents and one published application.</li>
         </ul>
       </div>
     </div>
@@ -274,7 +277,7 @@
       <ul>
         <li><b>Moved about 600 engineers</b> across a multi-geography business unit, <b>540 of them outside my line</b>, from assisted coding to agentic workflows using spec-driven development and an AI harness: <b>3x delivery velocity</b> on stories completed and story points delivered, and <b>30% higher engagement</b>.</li>
         <li><b>Steered adoption through month-to-month shifts in models and tools:</b> carried early-adopter feedback into leadership decisions when a cloud-to-self-hosted vendor model change unsettled them; met web, file-system and driver C programmers at their different readiness (experienced systems programmers held that domain expertise comes from experience, and the models had to earn that trust); kept teams steady through job fears as access widened, holding evidence and transparent measures in front of leaders.</li>
-        <li><b>In a 60-engineer direct line:</b> Model Context Protocol tooling picked interface components from the library off design screens, taking graphical interface build from 6 weeks to 1 week; stub generation with AI validation and safeguarding of interface contracts took integration from 3 weeks to 1 week; Angular upgrades and security fixes took one third of the time. Adoption followed readiness: 30 percent early at one third of the time, 40 percent as models matured, and the last 30 percent brought along with steady support as job fears eased.</li>
+        <li><b>In a 60-engineer direct line:</b> Model Context Protocol tooling picked interface components from the library off design screens, taking component build from 6 weeks to 1 week; stub generation with AI validation and safeguarding of interface contracts took integration from 3 weeks to 1 week; Angular upgrades and security fixes took one third of the time. Adoption followed readiness: 30 percent early at one third of the time, 40 percent as models matured, and the last 30 percent brought along with steady support as job fears eased.</li>
         <li><b>Fine-tuned on-premise code models</b> to a million-line codebase with Dell IT and evaluated per-team code-generation effectiveness; built the knowledge layer on the organisation's AI harness and large-language-model architecture documentation for grounded, non-hallucinating answers: wiki creation and update inside the agentic loop, reverse traceability, scenario analysis, and optimisation of system test scenarios with <b>80% cost savings</b>; applied PhD research concepts on grounding, trust and security in agentic AI systems.</li>
         <li><b>Appointed champion for Agile and Scrum at scale</b> across a 600-engineer business unit; led Dell's transformation by influence over about seven years, from waterfall to Agile Scrum and then Scrum at Scale; owned the design of roles, metrics, process, tools, releases and executive dashboards. Broke a 10-month release with late integration and back-loaded risk into vertical slices so high-value increments reached customers in 3 months: a single prioritized backlog, vertical slicing by product owners and architects, sprint-level incremental planning, a strict minimum viable check per feature, automation-first delivery and feature flags; definition of ready and done at interfaces; solution-level demos with all stakeholders. Daily standups fed progress dashboards; Agile and Artificial Intelligence metrics reviewed with executives monthly; certified 100% of employees and leaders in Scrum; recognised with the Senior Vice President's Game Changer award.</li>
         <li><b>AI adoption surfaced the next bottlenecks</b> (hardware scarcity for parallel testing and 4-hour builds for a one-line change), pointing to code layout and moving development to microservices with the least compile and deployment dependencies; weak story writing surfaced spec-driven development, specification and stakeholder agreement, attention to detail, and fewer coding and integration issues.</li>
@@ -282,12 +285,12 @@
     </div>
 
     <div class="sec">
-      <div class="sec-h"><span class="num">05</span><h2>Organisation, people and industry</h2><span class="side">2 &rarr; 100 &middot; 22,500+</span></div>
+      <div class="sec-h"><span class="num">05</span><h2>Organisation, people and industry</h2><span class="side">Built from the first hire</span></div>
       <div class="two">
         <ul>
-          <li><b>Built the engineering team in Bengaluru from the ground up to 100 engineers over 9.8 years;</b> led 60 engineers directly across global locations through five leaders; as site leader for the manageability engineering function grew it to 100 with global reporting lines and a one-team culture; grew the India site as a team player with a collaborative one-team mindset across geographies.</li>
+          <li><b>Built people-first human-agent hybrid teams:</b> grew the engineering team in Bengaluru from the ground up to 100 engineers over 9.8 years; led 60 engineers directly across global locations through five leaders; as site leader for the manageability engineering function grew it to 100 with global reporting lines and a one-team culture; grew the India site as a team player with a collaborative one-team mindset across geographies.</li>
           <li><b>Senior managers, architects and product owners report in;</b> hired and coached niche hardware, file-system and security talent; grew engineers into management roles, architects and quality engineering, and into Scrum Master, Product Owner and Release Manager roles; held <b>95% retention of top talent</b>. Campus hiring panels at R V College of Engineering, PSG College of Technology, Manipal University Jaipur and International Institute of Information Technology, Bhubaneswar; mentor to ten employees pursuing M.Tech at BITS Pilani.</li>
-          <li><b>Ran communities of practice</b> as Senior Engineering Manager: the Engineering Manager Community of Practice, plus DevOps, tooling and innovation workshops; graduated from the LEAD program, <b>top 2% of Dell Technologies leaders</b>.</li>
+          <li><b>Built learning culture:</b> curated mandatory and optional courses for Dell's Products and Operations (P&O) learning programme under Jeff Clarke's organization, one level below the CEO; ran communities of practice as Senior Engineering Manager (Engineering Manager Community of Practice, plus DevOps, tooling and innovation workshops); graduated from the LEAD program, <b>top 2% of Dell Technologies leaders</b>.</li>
           <li><b>Team engagement above 95% (top-decile),</b> with 100% in trust, integrity and psychological safety; attrition held at 2% against a 7% company average; customer outcomes moved with team health: <b>support cases fell 50% and mean time to resolve fell 80%</b>.</li>
         </ul>
         <div>
@@ -304,7 +307,7 @@
     <div class="sec">
       <div class="sec-h"><span class="num">06</span><h2>Technical capabilities and patents</h2><span class="side">Selected depth</span></div>
       <div class="refs">
-        <p><b>Systems, reliability and SRE:</b> distributed systems, microservices, platform engineering, control-path services, system and infrastructure management, architecture review, trade-off reasoning, five-nines HA/DR, REST APIs (OpenAPI, Redfish), graphical user interface, customer supportability; OpenTelemetry, Arize Phoenix, telemetry, monitoring, SLOs and error budgets, incident management, alerting.</p>
+        <p><b>Systems, reliability and SRE:</b> distributed systems, microservices, platform engineering, control-path services, system and infrastructure management, architecture review, trade-off reasoning, five-nines HA/DR, REST APIs (OpenAPI, Redfish), management interfaces, customer supportability; OpenTelemetry, Arize Phoenix, telemetry, monitoring, SLOs and error budgets, incident management, alerting.</p>
         <p><b>Storage, data and security:</b> file, block and object storage; NAS, SAN, SDS; storage tiers; backup and recovery; distributed storage; appliance supportability; serviceability; SMI-S; PostgreSQL + pgvector, Cassandra, SQLAlchemy, Alembic, time-series, data pipelines, telemetry lifecycle; zero-trust, adaptive-trust authentication (patented), API security, governance, secure remote-connectivity.</p>
         <p><b>Cloud and platform:</b> Google Cloud, Vertex AI, AWS, Azure; Kubernetes, Docker, Istio; Infrastructure as Code (Ansible); continuous integration and continuous delivery; automation-first; software development life cycle; scaled Agile (Scrum, Scrum@Scale, SAFe), DevOps.</p>
         <p><b>Artificial Intelligence and machine learning:</b> PyTorch, TensorFlow, Hugging Face; fine-tuning, model evaluation, AutoML, Retrieval-Augmented Generation; evaluated local and online models including Gemma, Qwen, GLM, Claude, ChatGPT, Gemini and DeepSeek; LangGraph, Hermes Agent, Claude Code, Ollama, LiteLLM, DeepSeek API, Model Context Protocol; spec-driven development, eval-driven tooling, AI harness.</p>
