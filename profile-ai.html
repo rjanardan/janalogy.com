@@ -50,14 +50,9 @@
 
   .kicker { display: flex; align-items: center; gap: 8px; margin: 13px 0 6px; font: 600 7pt/1.1 var(--mono); letter-spacing: .15em; text-transform: uppercase; color: var(--teal); break-after: avoid; page-break-after: avoid; }
   .kicker::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-  .kicker .mine { color: var(--amber); letter-spacing: .1em; }
 
   .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; margin: 0 0 9px; }
   .stat { min-height: 22.8mm; padding: 7px 7.5px 6px; background: var(--cream); border: 1px solid var(--line); border-top: 2px solid var(--teal); break-inside: avoid; }
-  .stat:nth-child(5n+2) { border-top-color: var(--navy); }
-  .stat:nth-child(5n+3) { border-top-color: var(--amber); }
-  .stat:nth-child(5n+4) { border-top-color: #7a8f4e; }
-  .stat:nth-child(5n+5) { border-top-color: var(--teal); background: var(--mint); }
   .stat b { display: block; margin-bottom: 2px; color: var(--navy); font: 700 15.2pt/1.02 var(--serif); letter-spacing: -.01em; }
   .stat span { display: block; color: #4b5863; font-size: 6.9pt; line-height: 1.29; }
   .stat small { display: block; color: var(--teal); font: 600 5.8pt/1.2 var(--mono); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 2px; }
@@ -68,8 +63,6 @@
 
   .mandate { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 2px; }
   .mcard { padding: 8px 9px 7px; background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--teal); }
-  .mcard:nth-child(2) { border-left-color: var(--amber); }
-  .mcard:nth-child(3) { border-left-color: var(--navy); }
   .mcard h3 { margin: 0 0 3px; color: var(--navy); font: 700 9pt/1.25 var(--serif); }
   .mcard p { margin: 0 0 2px; font-size: 7.8pt; line-height: 1.35; color: #3a4854; }
   .mcard ul { margin: 0; }
@@ -155,7 +148,7 @@
     <div class="topband"></div>
     <header class="mast">
       <div>
-        <p class="eyebrow">Director of Engineering &middot; AI-native operating model</p>
+        <p class="eyebrow">Director of Engineering &middot; Agentic AI, LLM evaluation and grounding</p>
         <h1>Janardan Revuru</h1>
         <p class="headline">AI adoption at enterprise scale <span>&middot;</span> 600 engineers <span>&middot;</span> 3x velocity <span>&middot;</span> 0&rarr;1 products</p>
         <p class="contact">
@@ -223,11 +216,11 @@
 
     <div class="kicker"><span class="mine">02</span> Recent positions</div>
     <div class="positions">
+      <div class="pos"><b>Knowledge Sidekick</b><span>Founder &amp; Principal Consultant<br>Oct 2026 to Present</span></div>
       <div class="pos"><b>Dell Technologies</b><span>Director of Engineering<br>Aug 2021 to Sep 2026</span></div>
       <div class="pos"><b>Dell Technologies</b><span>Senior Manager<br>Dec 2016 to Jul 2021</span></div>
-      <div class="pos"><b>Hewlett Packard Enterprise</b><span>Engineering Manager<br>Mar 2011 to Dec 2016</span></div>
     </div>
-    <p class="earlier">Earlier, networking and telecom products (Feb 2011 to Jan 1997): <b>Nortel</b> &middot; <b>Motorola</b> &middot; <b>Tasman Networks</b> &middot; <b>SIEMENS</b> &middot; <b>Amber Networks</b> &middot; <b>Wipro</b></p>
+    <p class="earlier">Earlier: <b>Hewlett Packard Enterprise</b> (2011 to 2016) &middot; <b>Nortel</b> &middot; <b>Motorola</b> &middot; <b>Tasman Networks</b> &middot; <b>SIEMENS</b> &middot; <b>Amber Networks</b> &middot; <b>Wipro</b> (1997 to 2011)</p>
     <footer class="pfoot"><span>Janardan Revuru &middot; Director of Engineering</span><span>Bengaluru 560100 &middot; janalogy.com</span><span>Page 1 of 3</span></footer>
   </section>
 
@@ -236,7 +229,11 @@
     <header class="runhead"><span><b>Janardan Revuru</b> &middot; AI-native operating model and Artificial Intelligence transformation</span><span>Page 2 of 3</span></header>
 
     <div class="sec">
-      <div class="sec-h"><span class="num">01</span><h2>Experience</h2><span class="side">2011 to 2026</span></div>
+      <div class="sec-h"><span class="num">01</span><h2>Experience</h2><span class="side">2011 to Present</span></div>
+      <div class="row">
+        <div class="when">Oct 2026 to Present</div>
+        <div class="what"><b>Knowledge Sidekick</b> <span class="co">| Founder &amp; Principal Consultant</span><p>Independent knowledge-engineering practice applying PhD research on agent-to-agent communication to enterprise AI: agentic AI, LLM evaluation, grounding and context engineering; research at knowledgesidekick.org, practice briefs at knowledgesidekick.com.</p></div>
+      </div>
       <div class="row">
         <div class="when">Aug 2021 to Sep 2026</div>
         <div class="what"><b>Dell Technologies</b> <span class="co">| Director of Engineering</span><p>Led management-plane, supportability and Artificial Intelligence adoption across a 600-engineer, multi-geography business unit; grew a Bengaluru engineering team from 2 to 100, leading 60 engineers directly across global locations through five leaders. Appointed champion for Artificial Intelligence adoption and Agile and Scrum at scale.</p></div>
@@ -258,12 +255,12 @@
     <div class="sec">
       <div class="sec-h"><span class="num">02</span><h2>Artificial Intelligence adoption at scale</h2><span class="side">600 engineers &middot; 3x</span></div>
       <ul>
-        <li><b>Moved about 600 engineers</b> across a multi-geography business unit, <b>540 of them outside my line</b>, from assisted coding to agentic workflows using spec-driven development and an AI harness: <b>3x delivery velocity</b> on stories completed and story points delivered, and <b>30% higher engagement</b>.</li>
+          <li><b>Moved about 600 engineers</b> across a multi-geography business unit, <b>540 of them outside my line</b>, from assisted coding to agentic workflows using spec-driven development and an AI harness: <b>3x delivery velocity</b> on stories completed and story points delivered, and <b>30% higher engagement</b>.</li>
         <li><b>Steered adoption through month-to-month shifts in models and tools:</b> carried early-adopter feedback into leadership decisions when a cloud-to-self-hosted vendor model change unsettled them; met web, file-system and driver C programmers at their different readiness (experienced systems programmers held that domain expertise comes from experience, and the models had to earn that trust); kept teams steady through job fears as access widened, holding evidence and transparent measures in front of leaders.</li>
         <li><b>In a 60-engineer direct line:</b> Model Context Protocol tooling picked interface components from the library off design screens, taking component build from 6 weeks to 1 week; stub generation with AI validation and safeguarding of interface contracts took integration from 3 weeks to 1 week; Angular upgrades and security fixes took one third of the time. Adoption followed readiness: 30 percent early at one third of the time, 40 percent as models matured, and the last 30 percent brought along with steady support as job fears eased.</li>
         <li><b>Fine-tuned on-premise code models</b> to a million-line codebase with Dell IT and evaluated per-team code-generation effectiveness, migrating the toolchain as model quality improved.</li>
         <li><b>Built the knowledge layer</b> on the organisation's AI harness and large-language-model architecture documentation for grounded, non-hallucinating answers: wiki creation and update inside the agentic loop, reverse traceability, scenario analysis, and optimisation of system test scenarios with <b>80% cost savings</b>; applied PhD research concepts on grounding, trust and security in agentic AI systems.</li>
-        <li><b>Research and writing practice:</b> AI-native teams, the knowledge layer, platform ownership, token economics, model selection for agentic workflows and sovereign AI; research notes at knowledgesidekick.org.</li>
+        <li><b>AI-native organisation (Knowledge Sidekick).</b> Publishes practice on how a company operates around agents: ownership, approval and measurement, human&ndash;agent teams, the agent harness, cost per accepted outcome; at knowledgesidekick.org.</li>
       </ul>
     </div>
 
@@ -273,7 +270,6 @@
         <li><b>Appointed champion for Agile and Scrum at scale</b> across a 600-engineer business unit; led Dell's transformation by influence over about seven years, from waterfall to Agile Scrum and then Scrum at Scale; owned the design of roles, metrics, process, tools, releases and executive dashboards.</li>
         <li><b>Broke a 10-month release with late integration and back-loaded risk into vertical slices</b> so high-value increments reached customers in 3 months: a single prioritized backlog and vertical slicing by product owners and architects put the whole organisation on the most important work, with no wasted resources, no repeated priority debates, and fungible, cross-skilled engineers contributing outside their home domain; <b>value landed in one month where it took three</b>.</li>
         <li><b>Made delivery predictable:</b> sprint-level incremental planning, a strict minimum viable check per feature, automation-first delivery, feature flags to control risk, definition of ready and definition of done at interfaces so quality is built at each hand-off point (checkpoints and milestones kept for status), and solution-level demos with all stakeholders including product management for visibility, feedback and continuous learning.</li>
-        <li><b>Daily standups fed progress dashboards</b> so leaders saw status daily; defined, measured and improved Agile and Artificial Intelligence metrics across transformation programs applied to teams outside my line of reporting, and reviewed progress with executives monthly.</li>
         <li><b>AI adoption surfaced the next bottlenecks</b> (hardware scarcity for parallel testing and 4-hour builds for a one-line change), pointing to code layout and moving development to microservices with the least compile and deployment dependencies; weak story writing surfaced spec-driven development, specification and stakeholder agreement, attention to detail, and fewer coding and integration issues.</li>
         <li><b>Certified 100% of employees and leaders in Scrum,</b> wrote the tutorial decks, and ran portfolio-level executive Scrum events; recognised with the <b>Senior Vice President's Game Changer award</b> for the transformation work.</li>
       </ul>
