@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="spec">
+<head>
+<meta charset="UTF-8">
+<title>Janardan Revuru — AI Infrastructure, LLM Evaluation, Agentic AI & Governance Learning Plan</title>
+<meta name="description" content="Structured learning path for AI Infrastructure, LLM Evaluation, Agentic AI, and AI Governance leveraging Dell infrastructure expertise and PhD research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff; --bg-elevated:#f6f8fb; --grid-line:rgba(79,70,229,0.06);
+    --text:#101828; --text-muted:#5c6b82; --accent:#4f46e5; --accent-2:#0e7490;
+    --border:rgba(16,24,40,0.16); --border-strong:rgba(16,24,40,0.45);
+    --font-display:'IBM Plex Sans', sans-serif; --font-body:'IBM Plex Sans', sans-serif;
+    --font-mono:'JetBrains Mono', monospace;
+    --radius:0px; --tracking-eyebrow:0.08em;
+  }
+  *[data-theme="spec"] .wrap{counter-reset:sec;}
+  *[data-theme="spec"] h2.section-title{font-size:clamp(20px,2.6vw,26px);font-weight:650;counter-increment:sec;}
+  *[data-theme="spec"] h2.section-title::before{content:counter(sec,decimal-leading-zero) "\2002";font-family:var(--font-mono);font-size:15px;font-weight:600;color:var(--accent);letter-spacing:.04em;margin-right:.35em;}
+  *[data-theme="spec"] .eyebrow{color:var(--accent);}
+  *[data-theme="spec"] .btn{border-radius:0;}
+  *[data-theme="spec"] .stat{border-radius:0;}
+  *[data-theme="spec"] .pillar-card{box-shadow:none;}
+  *[data-theme="spec"] .pillar-card{border-radius:0;}
+  *[data-theme="spec"] .num{font-family:var(--font-mono);font-weight:600;}
+  *[data-theme="spec"] .pillar-card{box-shadow:none;}
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;overflow-x:hidden;}
+  body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.6;font-size:16px;transition:background .35s ease, color .35s ease;}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--space-5);}
+  h1,h2,h3{font-family:var(--font-display);font-weight:600;margin:0;}
+  .eyebrow{font-family:var(--font-mono);font-size:11px;letter-spacing:var(--tracking-eyebrow);text-transform:uppercase;color:var(--accent);margin:0 0 var(--space-2);}
+  header{padding:var(--space-7) 0 var(--space-5);border-bottom:1px solid var(--border);}
+  .header-row{display:flex;align-items:center;gap:var(--space-6);margin-bottom:var(--space-4);}
+  .headshot{width:140px;height:140px;border-radius:50%;overflow:hidden;flex-shrink:0;border:1px solid var(--border-strong);background:var(--grid-line);display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:10px;color:var(--text-muted);text-align:center;}
+  .headshot img{width:100%;height:100%;object-fit:cover;}
+  .header-text .name{margin-bottom:0;}
+  .name{font-size:clamp(32px,5vw,52px);line-height:1.05;margin-bottom:var(--space-2);}
+  .tagline{font-size:clamp(15px,2vw,18px);color:var(--text-muted);max-width:none;margin-bottom:var(--space-4);}
+  .contact-row{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-5);font-family:var(--font-mono);font-size:13px;color:var(--text-muted);}
+  .contact-row a{color:var(--text);}
+  .contact-row span.sep{color:var(--border-strong);}
+  .cta-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:var(--space-4);margin-top:var(--space-4);}
+  .cta-row .btn{text-align:center;justify-content:center;}
+  .btn{display:inline-block;font-family:var(--font-mono);font-size:13px;text-transform:uppercase;letter-spacing:.04em;padding:12px 20px;border-radius:24px;border:1px solid var(--border-strong);color:var(--text);}
+  .btn:hover{text-decoration:none;background:var(--grid-line);}
+  .btn.primary{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:600;}
+  .btn.primary:hover{opacity:.9;background:var(--accent);}
+  section{padding:var(--space-6) 0;border-bottom:1px solid var(--border);}
+  section:last-of-type{border-bottom:none;}
+  h2.section-title{font-size:clamp(22px,3vw,28px);margin-bottom:var(--space-2);}
+  .section-sub{color:var(--text-muted);font-size:14.5px;max-width:640px;margin-bottom:var(--space-4);}
+  .pillar-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:var(--space-4);}
+  .pillar-card{border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-5);background:var(--bg-elevated);display:flex;flex-direction:column;gap:var(--space-2);transition:border-color .2s ease;}
+  .pillar-card:hover{border-color:var(--border-strong);}
+  .pillar-card .pillar-title{font-family:var(--font-display);font-weight:600;font-size:16px;}
+  .pillar-card .pillar-desc{color:var(--text-muted);font-size:13.5px;flex:1;}
+  .pillar-card .pillar-link{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.04em;}
+  .stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-4);margin-bottom:var(--space-4);}
+  .stat{border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-4);text-align:center;background:var(--bg-elevated);}
+  .stat .num{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--accent);}
+  .stat .label{font-family:var(--font-mono);font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;margin-top:4px;}
+  .company-wall{display:grid;grid-template-columns:1.6fr 1fr;gap:var(--space-5);margin-top:var(--space-4);}
+  .company-bucket{border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-5);background:var(--bg-elevated);}
+  .bucket-title{font-family:var(--font-mono);font-size:11px;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:var(--space-4);border-bottom:1px solid var(--border);padding-bottom:var(--space-2);}
+  .logo-strip{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-5) var(--space-7);}
+  .logo-item{height:28px;transition:transform .2s ease;display:flex;align-items:center;justify-content:center;position:relative;}
+  .logo-item:hover{transform:scale(1.05);}
+  .logo-item img{height:100%;width:auto;max-width:110px;object-fit:contain;}
+  .logo-badge{font-family:var(--font-display);font-weight:700;font-size:13px;color:var(--text);letter-spacing:-0.01em;padding:4px 8px;border:1px solid var(--border-strong);border-radius:2px;background:var(--bg);text-transform:uppercase;white-space:nowrap;}
+  .logo-item::after{content:attr(data-title);position:absolute;bottom:100%;left:50%;transform:translateX(-50%) translateY(-8px);background:var(--text);color:var(--bg);padding:5px 9px;font-family:var(--font-mono);font-size:10px;white-space:nowrap;border-radius:2px;opacity:0;pointer-events:none;transition:all 0.15s ease;box-shadow:0 4px 12px rgba(0,0,0,0.15);z-index:10;}
+  .logo-item:hover::after{opacity:1;transform:translateX(-50%) translateY(-4px);}
+  @media (max-width:768px){
+    .stat-row{grid-template-columns:repeat(2,1fr);}
+    .stat-row-2{grid-template-columns:repeat(2,1fr);}
+    .company-wall{grid-template-columns:1fr;gap:var(--space-4);}
+  }
+  @media (max-width:480px){
+    .stat-row{grid-template-columns:1fr;}
+    .stat-row-2{grid-template-columns:1fr;}
+  }
+  .community-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-5);}
+  .community-card{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--bg-elevated);}
+  .community-logo{aspect-ratio:2/1;background:var(--bg-elevated);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:center;padding:var(--space-2);font-family:var(--font-mono);font-size:10px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.04em;}
+  .community-logo img{max-width:90%;max-height:90%;object-fit:contain;}
+  .community-body{padding:var(--space-4);}
+  .community-body .c-title{font-family:var(--font-display);font-weight:600;font-size:16px;margin-bottom:4px;}
+  .community-body .c-meta{font-family:var(--font-mono);font-size:11px;color:var(--accent);margin-bottom:8px;text-transform:uppercase;letter-spacing:.04em;}
+  .community-body p{font-size:13.5px;color:var(--text-muted);margin:0 0 var(--space-3);}
+  .c-members{font-family:var(--font-mono);font-size:12px;font-weight:600;color:var(--accent);margin-bottom:var(--space-3);}
+  .community-body a{display:inline-block;font-size:13.5px;}
+  .community-body a + br + a{margin-top:6px;}
+  .cta-banner{border:1px dashed var(--border-strong);border-radius:var(--radius);padding:var(--space-6);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-4);}
+  .cta-banner .cta-text .cta-title{font-family:var(--font-display);font-weight:600;font-size:18px;margin-bottom:4px;}
+  .cta-banner .cta-text p{color:var(--text-muted);font-size:13.5px;max-width:440px;}
+  .simple-list{list-style:none;margin:0;padding:0;}
+  .simple-list li{display:flex;justify-content:space-between;gap:var(--space-4);padding:var(--space-3) 0;border-top:1px solid var(--border);font-size:14.5px;}
+  .simple-list li:first-child{border-top:none;}
+  .simple-list .meta{font-family:var(--font-mono);font-size:12px;color:var(--text-muted);white-space:nowrap;}
+  footer{padding:var(--space-6) 0 var(--space-7);}
+  .titleblock{border:1px solid var(--border-strong);border-radius:var(--radius);font-family:var(--font-mono);font-size:12px;}
+  .titleblock-row{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--border);}
+  .titleblock-row:first-child{border-top:none;}
+  .titleblock-cell{padding:var(--space-3) var(--space-4);border-left:1px solid var(--border);}
+  .titleblock-cell:first-child{border-left:none;}
+  .titleblock-cell .k{color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;font-size:10px;margin-bottom:3px;}
+  .titleblock-cell .v{color:var(--text);}
+  .footer-links{margin-top:var(--space-5);display:flex;flex-wrap:gap:var(--space-2) var(--space-5);font-family:var(--font-mono);font-size:13px;}
+  @media (max-width:640px){
+    .titleblock-row{grid-template-columns:1fr;}
+    .titleblock-cell{border-left:none;border-top:1px solid var(--border);}
+    .titleblock-cell:first-child{border-top:none;}
+    .site-menu-panel{width:220px;}
+    .cta-banner{flex-direction:column;align-items:flex-start;}
+    .simple-list li{flex-wrap:wrap;}
+    .simple-list .meta{white-space:normal;}
+  }
+</style>
+</head>
+<body>
+<div class="theme-nav" aria-label="Visual theme picker">
+  <div class="theme-nav-inner" role="group" aria-label="Choose visual theme">
+    <span class="theme-nav-label">Theme</span>
+    <button type="button" data-theme-btn="spec" aria-pressed="true">Spec</button>
+    <button type="button" data-theme-btn="signal" aria-pressed="false">Signal</button>
+    <button type="button" data-theme-btn="drafting" aria-pressed="false">Drafting</button>
+    <button type="button" data-theme-btn="preprint" aria-pressed="false">Preprint</button>
+    <button type="button" data-theme-btn="swiss" aria-pressed="false">Swiss</button>
+    <button type="button" data-theme-btn="onyx" aria-pressed="false">Onyx</button>
+    <button type="button" data-theme-btn="terminal" aria-pressed="false">Terminal</button>
+    <button type="button" data-theme-btn="ledger" aria-pressed="false">Ledger</button>
+    <button type="button" data-theme-btn="studio" aria-pressed="false">Studio</button>
+    <button type="button" data-theme-btn="blueprint" aria-pressed="false">Blueprint</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <header>
+    <div class="header-row">
+      <div class="headshot">
+        <img src="images/profile/headshot.jpg" alt="Janardan Revuru" onerror="this.style.display='none'; this.parentElement.textContent='Photo';">
+      </div>
+      <div class="header-text">
+        <p class="eyebrow">Engineering Leader· AI Adoption at Enterprise Scale · Multi-Agent AI Research</p>
+        <h1 class="name">Janardan Revuru</h1>
+      </div>
+    </div>
+    <p class="tagline">Learning plan for AI Infrastructure, LLM Evaluation, Agentic AI, and AI Governance – building on Dell infrastructure expertise and PhD research in Agent-to-Agent Communication.</p>
+    <div class="contact-row">
+      <span>Bengaluru, India</span><span class="sep">/</span>
+      <a href="mailto:janardan.revuru@gmail.com">janardan.revuru@gmail.com</a><span class="sep">/</span>
+      <a href="https://linkedin.com/in/rjanardan" target="_blank" rel="noopener">linkedin.com/in/rjanardan</a>
+    </div>
+    <div class="cta-row">
+      <a class="btn primary" href="index.html">Home</a>
+      <a class="btn" href="profile.html">Full Profile &amp; Resume</a>
+      <a class="btn" href="business-profile.html">Business Consulting Profile</a>
+      <a class="btn" href="https://knowledgesidekick.org" target="_blank" rel="noopener">Knowledge Sidekick</a>
+    </div>
+  </header>
+
+  <section id="overview">
+    <h2 class="section-title">Learning Focus Areas</h2>
+    <p class="section-sub">Structured 90-day plan to build demonstrable expertise in AI-specific infrastructure, evaluation, agentic systems, and governance – leveraging existing subscriptions and hands-on projects.</p>
+    <div class="pillar-grid">
+      <div class="pillar-card">
+        <div class="pillar-title">AI Infrastructure</h4>
+        <div class="pillar-desc">Optimizing storage, networking, and servers for LLM workloads – applying Dell expertise to GPU memory hierarchy, KV cache efficiency, and AI-optimized MLOps pipelines.</div>
+        <a class="pillar-link" href="#ai-infra">View plan</a>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-title">LLM Evaluation</h4>
+        <div class="pillar-desc">Designing trust-centric evals for hallucination, bias, and compliance – using Hugging Face Evaluate and custom datasets grounded in data protection knowledge.</div>
+        <a class="pillar-link" href="#llm-evals">View plan</a>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-title">Agentic AI</h4>
+        <div class="pillar-desc">Building safe, observable agents with guardrails and human-in-the-loop – extending PhD grounding research to production-grade patterns (LangGraph, Hermes Agent).</div>
+        <a class="pillar-link" href="#agentic-ai">View plan</a>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-title">AI Governance</h4>
+        <div class="pillar-desc">Bridging GDPR/DPDP knowledge with AI-specific controls – drafting playbooks, model cards, and impact assessments for SME clients.</div>
+        <a class="pillar-link" href="#ai-gov">View plan</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="ai-infra">
+    <h2 class="section-title">AI Infrastructure</h2>
+    <p class="section-sub">Leveraging Dell storage/networking/server background to optimize the stack for LLMs and agentic systems.</p>
+    <div class="grid">
+      <div class="card">
+        <h4>Core Learning (Weeks 1-2)</h4>
+        <ul>
+          <li>Coursera: <a href="https://www.coursera.org/learn/accelerate-llm-inference" target="_blank">Accelerate LLM Inference: From Quantization to Speculative Decoding</a> (DeepLearning.AI) – free audit</li>
+          <li>LinkedIn Learning: <a href="https://www.linkedin.com/learning/ai-infrastructure-at-scale" target="_blank">AI Infrastructure at Scale</a> (NVIDIA) – included</li>
+          <li>Focus: KV cache optimization, tensor parallelism, memory hierarchy, GPU storage tiers, power/cooling for AI clusters.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Hands-on Project</h4>
+        <ul>
+          <li>Build an MLOps pipeline for Llama 3 fine-tuning:</li>
+          <li>Tools: MLflow + Weights & Biases + Triton Inference Server</li>
+          <li>Log traces with OpenTelemetry (familiar from profile)</li>
+          <li>Deploy on GPU-optimized storage (apply Dell SDS/NAS expertise)</li>
+          <li>Publish repo + 1-pager on <a href="https://knowledgesidekick.org" target="_blank">knowledgesidekick.org</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Outcome</h4>
+        <ul>
+          <li>Demonstrable expertise in AI-specific infrastructure optimizations</li>
+          <li>Ready to advise SMEs on cost-effective AI workload deployment</li>
+          <li>Public artifact proving ability to bridge traditional infra and AI needs</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="llm-evals">
+    <h2 class="section-title">LLM Evaluation</h2>
+    <p class="section-sub">Moving beyond accuracy to trust-centric evals for hallucination, bias, compliance, and safety.</p>
+    <div class="grid">
+      <div class="card">
+        <h4>Core Learning (Weeks 3-4)</h4>
+        <ul>
+          <li>Coursera: <a href="https://www.coursera.org/learn/llm-evaluation" target="_blank">LLM Evaluation: From Benchmarks to Real-World Alignment</a> (DeepLearning.AI) – free audit</li>
+          <li>LinkedIn Learning: <a href="https://www.linkedin.com/learning/practical-guide-to-llm-evaluation" target="_blank">Practical Guide to LLM Evaluation</a> (Google Cloud) – included</li>
+          <li>Focus: Designing eval sets for hallucination (REAL-ToxicityPrompts), bias (HolisticBias), robustness, latency, and data leakage.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Hands-on Project</h4>
+        <ul>
+          <li>Create a domain-specific eval suite for GDPR-compliant chatbots:</li>
+          <li>Tools: Hugging Face Evaluate + DeepEval + Ragas</li>
+          <li>Dataset: Custom prompts testing PII leakage, consent validation, data minimization</li>
+          <li>Automate in CI/CD (apply delivery pipeline expertise)</li>
+          <li>Publish eval suite on HF Hub + results on <a href="https://knowledgesidekick.org" target="_blank">knowledgesidekick.org</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Outcome</h4>
+        <ul>
+          <li>Reproducible eval framework for AI readiness assessments</li>
+          <li>Credible proof of ability to measure AI trustworthiness</li>
+          <li>Foundation for Data Strategy & Governance Foundation offering</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="agentic-ai">
+    <h2 class="section-title">Agentic AI</h2>
+    <p class="section-sub">Building safe, scalable agents with guardrails, observability, and human-in-the-loop – extending PhD grounding research.</p>
+    <div class="grid">
+      <div class="card">
+        <h4>Core Learning (Weeks 5-6)</h4>
+        <ul>
+          <li>Coursera: <a href="https://www.coursera.org/learn/agentic-ai-patterns" target="_blank">Agentic AI Patterns and Best Practices</a> (DeepLearning.AI) – free audit</li>
+          <li>LinkedIn Learning: <a href="https://www.linkedin.com/learning/building-agentic-applications-with-langgraph" target="_blank">Building Agentic Applications with LangGraph</a> – included</li>
+          <li>Focus: State management, tool chaining, error handling, human-in-the-loop, LangGraph orchestration, Hermes Agent-inspired context handling.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Hands-on Project</h4>
+        <ul>
+          <li>Build a guardrail-enabled agent for DPDP compliance checks:</li>
+          <li>Tools: LangGraph + NVIDIA NeMo Guardrails (or LlamaGuard)</li>
+          <li>Use case: Validate user consent requests against DPDP Act Sections 8-12</li>
+          <li>Observability: Log traces to Arize Phoenix (known from profile)</li>
+          <li>Publish code + 2-pager on <a href="https://knowledgesidekick.org" target="_blank">knowledgesidekick.org</a> on "Building Trustworthy Agentic Systems for Data Compliance"</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Outcome</h4>
+        <ul>
+          <li>Demonstrable agentic system with safety controls</li>
+          <li>Proof of ability to apply grounding research to production</li>
+          <li>Core IP for Agentic AI Development consulting offering</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="ai-gov">
+    <h2 class="section-title">AI Governance</h2>
+    <p class="section-sub">Bridging GDPR/DPDP expertise with AI-specific risks (bias, hallucination, autonomy) to build trust.</p>
+    <div class="grid">
+      <div class="card">
+        <h4>Core Learning (Weeks 7-8)</h4>
+        <ul>
+          <li>Coursera: <a href="https://www.coursera.org/learn/ai-governance-managing-risk" target="_blank">AI Governance: Managing Risk and Compliance</a> (DeepLearning.AI) – free audit</li>
+          <li>LinkedIn Learning: <a href="https://www.linkedin.com/learning/responsible-ai-principles-practices" target="_blank">Responsible AI: Principles and Practices</a> (Microsoft) – included</li>
+          <li>Focus: Model cards, datasheets, algorithmic impact assessments, AI Act, NIST RMF, fairness tools (Fairlearn), transparency logs.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Hands-on Project</h4>
+        <ul>
+          <li>Draft an AI Governance Playbook for SMEs:</li>
+          <li>Sources: IAPP AI Governance Resource Center, OECD AI Principles, NIST AI RMF</li>
+          <li>Sections: Risk ID (bias, hallucination, autonomy), Controls (evals, guardrails, human-in-the-loop), Templates (model card, DSR log), Monitoring plan, Incident response</li>
+          <li>Publish on <a href="https://knowledgesidekick.org" target="_blank">knowledgesidekick.org</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Outcome</h4>
+        <ul>
+          <li>Actionable governance framework for SME clients</li>
+          <li>Credible extension of data protection expertise to AI</li>
+          <li>Foundation for Data Governance & Compliance Program offering</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="integration">
+    <h2 class="section-title">90-Day Integration Project</h2>
+    <p class="section-sub">Combining all four domains into a demonstrable MVP for consulting.</p>
+    <div class="grid">
+      <div class="card">
+        <h4>Project: AI-Ready Data Protection System for SMEs</h4>
+        <ul>
+          <li><strong>Infra:</strong> Llama 3 fine-tuned on GPU-optimized storage (applying Dell SDS expertise)</li>
+          <li><strong>Evals:</strong> Custom DPDP-compliance eval set (measuring PII leakage, consent validation)</li>
+          <li><strong>Agentic:</strong> Compliance-checking agent with guardrails (validating data processing agreements)</li>
+          <li><strong>Gov:</strong> Published model card + impact assessment (transparency & accountability)</li>
+          <li>Orchestration: MLOps pipeline tying infra → evals → agentic → gov</li>
+          <li>Output: Public repo + detailed case study on <a href="https://knowledgesidekick.org" target="_blank">knowledgesidekick.org</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Why This Works</h4>
+        <ul>
+          <li>Leverages your unique background: infra leadership + PhD grounding + delivery expertise</li>
+          <li>Creates a tangible product clients can evaluate (not just theory)</li>
+          <li>Positions you as a trusted advisor who speaks both infrastructure and AI trust languages</li>
+          <li>Directly supports the three-pillar service architecture in your Resilire proposal</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="titleblock">
+      <div class="titleblock-row">
+        <div class="titleblock-cell"><div class="k">Page</div><div class="v">Learning Plan</div></div>
+        <div class="titleblock-cell"><div class="k">Updated</div><div class="v">2026-12-28</div></div>
+        <div class="titleblock-cell"><div class="k">Focus</div><div class="v">AI Infra · LLM Evals · Agentic AI · AI Gov</div></div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:janardan.revuru@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/rjanardan" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://janalogy.com">janalogy.com</a>
+      <a href="https://knowledgesidekick.org" target="_blank" rel="noopener">Knowledge Sidekick</a>
+      <a href="business-profile.html">Business Consulting Profile</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+  (function(){
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll('[data-theme-btn]');
+    var saved = null;
+    try { saved = localStorage.getItem('jr-theme'); } catch(e) {}
+    var validThemes = ['spec','signal','drafting','preprint','swiss','onyx','terminal','ledger','studio','blueprint'];
+    if (saved && validThemes.indexOf(saved) !== -1) { setTheme(saved); }
+    function setTheme(name){
+      root.setAttribute('data-theme', name);
+      buttons.forEach(function(b){
+        b.setAttribute('aria-pressed', b.getAttribute('data-theme-btn') === name ? 'true' : 'false');
+      });
+      try { localStorage.setItem('jr-theme', name); } catch(e) {}
+    }
+    buttons.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        setTheme(btn.getAttribute('data-theme-btn'));
+      });
+    });
+  })();
+</script>
+</body>
+</html>
